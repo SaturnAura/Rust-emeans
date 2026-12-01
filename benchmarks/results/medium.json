@@ -1,0 +1,86 @@
+{
+  "timestamp": "2026-12-01T01:25:38+0800",
+  "dataset": {
+    "generator": "isotropic Gaussian mixture from a seeded NumPy RandomState",
+    "seed": 2026,
+    "n": 120000,
+    "d": 64,
+    "k": 384,
+    "epochs": 3.0
+  },
+  "platform": {
+    "python": "3.11.5 (tags/v3.11.5:cce6ba9, Aug 24 2023, 14:38:34) [MSC v.1936 64 bit (AMD64)]",
+    "torch": "2.10.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "cpu": "Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",
+    "logical_threads": 12
+  },
+  "reference_note": "closing_handover is disabled because the installed FAISS wheel does not contain the new private C++ helpers required by Triton/CuTe closing; the CPU and GPU comparison use the same no-handover recipe.",
+  "methods": {
+    "reference-cpu": {
+      "timing": {
+        "cold_seconds": 0.28056870000000345,
+        "median_seconds": 0.3349893999984488,
+        "min_seconds": 0.28056870000000345,
+        "runs": [
+          0.28056870000000345,
+          0.36380169999938516,
+          0.36057570000048145,
+          0.3349893999984488,
+          0.3190735999996832
+        ]
+      },
+      "mse": 63.802274165852864,
+      "splits": 140
+    },
+    "rust-cpu": {
+      "timing": {
+        "cold_seconds": 0.16710910000074364,
+        "median_seconds": 0.17582880000009027,
+        "min_seconds": 0.16710910000074364,
+        "runs": [
+          0.16710910000074364,
+          0.17582880000009027,
+          0.17791439999928116,
+          0.17985870000120485,
+          0.17521250000027067
+        ]
+      },
+      "mse": 63.80227164408366,
+      "splits": 131
+    },
+    "reference-gpu": {
+      "timing": {
+        "cold_seconds": 0.3309692000002542,
+        "median_seconds": 0.041367400001036,
+        "min_seconds": 0.04112069999973755,
+        "runs": [
+          0.3309692000002542,
+          0.041166299999531475,
+          0.04112069999973755,
+          0.041367400001036,
+          0.04223959999944782
+        ]
+      },
+      "mse": 63.80227673014005,
+      "splits": 147
+    },
+    "rust-gpu-torch": {
+      "timing": {
+        "cold_seconds": 0.13394359999983863,
+        "median_seconds": 0.06442349999997532,
+        "min_seconds": 0.06092640000133542,
+        "runs": [
+          0.13394359999983863,
+          0.06340859999909298,
+          0.06443860000035784,
+          0.06442349999997532,
+          0.06092640000133542
+        ]
+      },
+      "mse": 63.802270511261625,
+      "splits": 160
+    }
+  }
+}

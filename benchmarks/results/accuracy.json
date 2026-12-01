@@ -1,0 +1,4035 @@
+{
+  "dataset": {
+    "n": 80000,
+    "d": 48,
+    "k": 256,
+    "epochs": 3,
+    "seed_count": 500,
+    "first_seed": 1,
+    "last_seed": 500,
+    "reference": "source-tree PyTorch native backend, closing_handover=False"
+  },
+  "mean_reference_mse": 47.84703583711636,
+  "mean_rust_cpu_delta_percent": -6.377461728113154e-06,
+  "mean_rust_gpu_delta_percent": -6.207473175523504e-06,
+  "max_absolute_rust_cpu_delta_percent": 1.4011107318800953e-05,
+  "max_absolute_rust_gpu_delta_percent": 1.4241363188727263e-05,
+  "rows": [
+    {
+      "seed": 1,
+      "reference_mse": 47.8326690939188,
+      "rust_cpu_mse": 47.83266544303894,
+      "rust_gpu_mse": 47.832666342830656,
+      "rust_cpu_delta_percent": -7.63260744607308e-06,
+      "rust_gpu_delta_percent": -5.751483656002421e-06
+    },
+    {
+      "seed": 2,
+      "reference_mse": 47.85273341157436,
+      "rust_cpu_mse": 47.852732032966614,
+      "rust_gpu_mse": 47.85272844045162,
+      "rust_cpu_delta_percent": -2.8809383545436162e-06,
+      "rust_gpu_delta_percent": -1.0388377813530525e-05
+    },
+    {
+      "seed": 3,
+      "reference_mse": 47.79983539443016,
+      "rust_cpu_mse": 47.799834085845944,
+      "rust_gpu_mse": 47.79983285837174,
+      "rust_cpu_delta_percent": -2.7376333089357274e-06,
+      "rust_gpu_delta_percent": -5.305579831027529e-06
+    },
+    {
+      "seed": 4,
+      "reference_mse": 47.850168843984605,
+      "rust_cpu_mse": 47.850164958381654,
+      "rust_gpu_mse": 47.85016747136116,
+      "rust_cpu_delta_percent": -8.120353689466953e-06,
+      "rust_gpu_delta_percent": -2.8685864128519256e-06
+    },
+    {
+      "seed": 5,
+      "reference_mse": 47.80701899973154,
+      "rust_cpu_mse": 47.80701595134735,
+      "rust_gpu_mse": 47.807015603542325,
+      "rust_cpu_delta_percent": -6.3764364566232246e-06,
+      "rust_gpu_delta_percent": -7.103955201870349e-06
+    },
+    {
+      "seed": 6,
+      "reference_mse": 47.78458210426569,
+      "rust_cpu_mse": 47.78458018341065,
+      "rust_gpu_mse": 47.78457846755981,
+      "rust_cpu_delta_percent": -4.019821786549471e-06,
+      "rust_gpu_delta_percent": -7.610626095999606e-06
+    },
+    {
+      "seed": 7,
+      "reference_mse": 47.90569586787224,
+      "rust_cpu_mse": 47.90569521846771,
+      "rust_gpu_mse": 47.905692226481435,
+      "rust_cpu_delta_percent": -1.355589385187983e-06,
+      "rust_gpu_delta_percent": -7.601164619952527e-06
+    },
+    {
+      "seed": 8,
+      "reference_mse": 47.84513830034733,
+      "rust_cpu_mse": 47.84513363437652,
+      "rust_gpu_mse": 47.845135836458205,
+      "rust_cpu_delta_percent": -9.752236007631865e-06,
+      "rust_gpu_delta_percent": -5.14971679743681e-06
+    },
+    {
+      "seed": 9,
+      "reference_mse": 47.90814684559107,
+      "rust_cpu_mse": 47.908145229148865,
+      "rust_gpu_mse": 47.90814565259218,
+      "rust_cpu_delta_percent": -3.374044521553543e-06,
+      "rust_gpu_delta_percent": -2.4901795736553822e-06
+    },
+    {
+      "seed": 10,
+      "reference_mse": 47.79330840570927,
+      "rust_cpu_mse": 47.79330490531921,
+      "rust_gpu_mse": 47.7933057066679,
+      "rust_cpu_delta_percent": -7.324017048393472e-06,
+      "rust_gpu_delta_percent": -5.6473206333507164e-06
+    },
+    {
+      "seed": 11,
+      "reference_mse": 47.798436154961585,
+      "rust_cpu_mse": 47.79843397064209,
+      "rust_gpu_mse": 47.798432267713544,
+      "rust_cpu_delta_percent": -4.569855571734394e-06,
+      "rust_gpu_delta_percent": -8.132584150555289e-06
+    },
+    {
+      "seed": 12,
+      "reference_mse": 47.843405865025524,
+      "rust_cpu_mse": 47.84340098018646,
+      "rust_gpu_mse": 47.84340059757233,
+      "rust_cpu_delta_percent": -1.0210057110882076e-05,
+      "rust_gpu_delta_percent": -1.100977888857102e-05
+    },
+    {
+      "seed": 13,
+      "reference_mse": 47.82687828110456,
+      "rust_cpu_mse": 47.8268746919632,
+      "rust_gpu_mse": 47.82687575634718,
+      "rust_cpu_delta_percent": -7.5044441438798515e-06,
+      "rust_gpu_delta_percent": -5.278950820919448e-06
+    },
+    {
+      "seed": 14,
+      "reference_mse": 47.86553048398495,
+      "rust_cpu_mse": 47.8655274438858,
+      "rust_gpu_mse": 47.86552764804363,
+      "rust_cpu_delta_percent": -6.3513328152353665e-06,
+      "rust_gpu_delta_percent": -5.9248091210939435e-06
+    },
+    {
+      "seed": 15,
+      "reference_mse": 47.85439409790039,
+      "rust_cpu_mse": 47.854391959381104,
+      "rust_gpu_mse": 47.85439113082886,
+      "rust_cpu_delta_percent": -4.468804437607332e-06,
+      "rust_gpu_delta_percent": -6.200207081086262e-06
+    },
+    {
+      "seed": 16,
+      "reference_mse": 47.83893677146435,
+      "rust_cpu_mse": 47.83893450489044,
+      "rust_gpu_mse": 47.838933573257926,
+      "rust_cpu_delta_percent": -4.73792701738418e-06,
+      "rust_gpu_delta_percent": -6.685362674563322e-06
+    },
+    {
+      "seed": 17,
+      "reference_mse": 47.869308427429196,
+      "rust_cpu_mse": 47.86930491828918,
+      "rust_gpu_mse": 47.86930485217571,
+      "rust_cpu_delta_percent": -7.33066787272918e-06,
+      "rust_gpu_delta_percent": -7.468780316433055e-06
+    },
+    {
+      "seed": 18,
+      "reference_mse": 47.87736030833721,
+      "rust_cpu_mse": 47.87735717182159,
+      "rust_gpu_mse": 47.87735663855076,
+      "rust_cpu_delta_percent": -6.551145670385949e-06,
+      "rust_gpu_delta_percent": -7.664972401233427e-06
+    },
+    {
+      "seed": 19,
+      "reference_mse": 47.87332809984684,
+      "rust_cpu_mse": 47.87332517108917,
+      "rust_gpu_mse": 47.8733249881506,
+      "rust_cpu_delta_percent": -6.117723128085117e-06,
+      "rust_gpu_delta_percent": -6.499853599795102e-06
+    },
+    {
+      "seed": 20,
+      "reference_mse": 47.868748217248914,
+      "rust_cpu_mse": 47.86874504108429,
+      "rust_gpu_mse": 47.86874475355148,
+      "rust_cpu_delta_percent": -6.63515288268357e-06,
+      "rust_gpu_delta_percent": -7.235822041540274e-06
+    },
+    {
+      "seed": 21,
+      "reference_mse": 47.86153340854645,
+      "rust_cpu_mse": 47.861529499816896,
+      "rust_gpu_mse": 47.86153044159413,
+      "rust_cpu_delta_percent": -8.166745346649407e-06,
+      "rust_gpu_delta_percent": -6.199033153464484e-06
+    },
+    {
+      "seed": 22,
+      "reference_mse": 47.8478119449377,
+      "rust_cpu_mse": 47.8478084312439,
+      "rust_gpu_mse": 47.84780884741545,
+      "rust_cpu_delta_percent": -7.343478547472415e-06,
+      "rust_gpu_delta_percent": -6.473696767539394e-06
+    },
+    {
+      "seed": 23,
+      "reference_mse": 47.79272566869259,
+      "rust_cpu_mse": 47.79272018222809,
+      "rust_gpu_mse": 47.79272144193649,
+      "rust_cpu_delta_percent": -1.1479706218953112e-05,
+      "rust_gpu_delta_percent": -8.843931875723854e-06
+    },
+    {
+      "seed": 24,
+      "reference_mse": 47.83515714046955,
+      "rust_cpu_mse": 47.83515409355164,
+      "rust_gpu_mse": 47.83515397286415,
+      "rust_cpu_delta_percent": -6.369620364488071e-06,
+      "rust_gpu_delta_percent": -6.62191907974119e-06
+    },
+    {
+      "seed": 25,
+      "reference_mse": 47.885861450839045,
+      "rust_cpu_mse": 47.885856867980955,
+      "rust_gpu_mse": 47.885858564901355,
+      "rust_cpu_delta_percent": -9.570378289858184e-06,
+      "rust_gpu_delta_percent": -6.026700993810863e-06
+    },
+    {
+      "seed": 26,
+      "reference_mse": 47.85470883626938,
+      "rust_cpu_mse": 47.854704931640626,
+      "rust_gpu_mse": 47.854706137108806,
+      "rust_cpu_delta_percent": -8.15934074749336e-06,
+      "rust_gpu_delta_percent": -5.640323885724996e-06
+    },
+    {
+      "seed": 27,
+      "reference_mse": 47.81631508142948,
+      "rust_cpu_mse": 47.816311679077145,
+      "rust_gpu_mse": 47.816311366271975,
+      "rust_cpu_delta_percent": -7.115463263041022e-06,
+      "rust_gpu_delta_percent": -7.769644105870555e-06
+    },
+    {
+      "seed": 28,
+      "reference_mse": 47.79360134038925,
+      "rust_cpu_mse": 47.79359706554413,
+      "rust_gpu_mse": 47.79359921228885,
+      "rust_cpu_delta_percent": -8.944387963616407e-06,
+      "rust_gpu_delta_percent": -4.452688928680004e-06
+    },
+    {
+      "seed": 29,
+      "reference_mse": 47.884207838892934,
+      "rust_cpu_mse": 47.884205014801026,
+      "rust_gpu_mse": 47.88420485857725,
+      "rust_cpu_delta_percent": -5.8977521755210205e-06,
+      "rust_gpu_delta_percent": -6.224005411059608e-06
+    },
+    {
+      "seed": 30,
+      "reference_mse": 47.86384155106545,
+      "rust_cpu_mse": 47.86383824520111,
+      "rust_gpu_mse": 47.863840466046334,
+      "rust_cpu_delta_percent": -6.906809468798514e-06,
+      "rust_gpu_delta_percent": -2.2668868226993766e-06
+    },
+    {
+      "seed": 31,
+      "reference_mse": 47.81640261874199,
+      "rust_cpu_mse": 47.81639830551148,
+      "rust_gpu_mse": 47.816400027656556,
+      "rust_cpu_delta_percent": -9.02039943850852e-06,
+      "rust_gpu_delta_percent": -5.418821347191738e-06
+    },
+    {
+      "seed": 32,
+      "reference_mse": 47.85055450817347,
+      "rust_cpu_mse": 47.85055141468048,
+      "rust_gpu_mse": 47.850552448165416,
+      "rust_cpu_delta_percent": -6.464905200065374e-06,
+      "rust_gpu_delta_percent": -4.305087097922211e-06
+    },
+    {
+      "seed": 33,
+      "reference_mse": 47.878047597146036,
+      "rust_cpu_mse": 47.87804404468536,
+      "rust_gpu_mse": 47.87804592297077,
+      "rust_cpu_delta_percent": -7.4198110655565586e-06,
+      "rust_gpu_delta_percent": -3.496749245712749e-06
+    },
+    {
+      "seed": 34,
+      "reference_mse": 47.86333934352398,
+      "rust_cpu_mse": 47.863333414840696,
+      "rust_gpu_mse": 47.86333498637676,
+      "rust_cpu_delta_percent": -1.2386689618448798e-05,
+      "rust_gpu_delta_percent": -9.103308040714353e-06
+    },
+    {
+      "seed": 35,
+      "reference_mse": 47.8215796030283,
+      "rust_cpu_mse": 47.82157830696106,
+      "rust_gpu_mse": 47.82157903071642,
+      "rust_cpu_delta_percent": -2.7102141975099414e-06,
+      "rust_gpu_delta_percent": -1.1967648982924572e-06
+    },
+    {
+      "seed": 36,
+      "reference_mse": 47.8982702275753,
+      "rust_cpu_mse": 47.89826684360504,
+      "rust_gpu_mse": 47.89826540043354,
+      "rust_cpu_delta_percent": -7.0649112005050085e-06,
+      "rust_gpu_delta_percent": -1.0077904155636475e-05
+    },
+    {
+      "seed": 37,
+      "reference_mse": 47.847296997356416,
+      "rust_cpu_mse": 47.84729514656067,
+      "rust_gpu_mse": 47.84729544746876,
+      "rust_cpu_delta_percent": -3.868130205031406e-06,
+      "rust_gpu_delta_percent": -3.2392376447809568e-06
+    },
+    {
+      "seed": 38,
+      "reference_mse": 47.87051568114757,
+      "rust_cpu_mse": 47.87051279182434,
+      "rust_gpu_mse": 47.870513861370085,
+      "rust_cpu_delta_percent": -6.035705257811941e-06,
+      "rust_gpu_delta_percent": -3.801457870711289e-06
+    },
+    {
+      "seed": 39,
+      "reference_mse": 47.88213333759308,
+      "rust_cpu_mse": 47.88212931556701,
+      "rust_gpu_mse": 47.88213031935692,
+      "rust_cpu_delta_percent": -8.399847262197113e-06,
+      "rust_gpu_delta_percent": -6.3034705344300335e-06
+    },
+    {
+      "seed": 40,
+      "reference_mse": 47.88733089170456,
+      "rust_cpu_mse": 47.88732862854004,
+      "rust_gpu_mse": 47.88732733530998,
+      "rust_cpu_delta_percent": -4.726019342538024e-06,
+      "rust_gpu_delta_percent": -7.426587589343114e-06
+    },
+    {
+      "seed": 41,
+      "reference_mse": 47.868880222797394,
+      "rust_cpu_mse": 47.868874175643924,
+      "rust_gpu_mse": 47.86887626616955,
+      "rust_cpu_delta_percent": -1.2632744783580563e-05,
+      "rust_gpu_delta_percent": -8.265553375075285e-06
+    },
+    {
+      "seed": 42,
+      "reference_mse": 47.8612169508934,
+      "rust_cpu_mse": 47.86121233634949,
+      "rust_gpu_mse": 47.86121313874722,
+      "rust_cpu_delta_percent": -9.641509779445556e-06,
+      "rust_gpu_delta_percent": -7.965000525800292e-06
+    },
+    {
+      "seed": 43,
+      "reference_mse": 47.865463089776036,
+      "rust_cpu_mse": 47.86545923805237,
+      "rust_gpu_mse": 47.865457915687564,
+      "rust_cpu_delta_percent": -8.04697880552041e-06,
+      "rust_gpu_delta_percent": -1.0809648831600072e-05
+    },
+    {
+      "seed": 44,
+      "reference_mse": 47.83079668414593,
+      "rust_cpu_mse": 47.83079166736603,
+      "rust_gpu_mse": 47.830792471575734,
+      "rust_cpu_delta_percent": -1.0488597823599122e-05,
+      "rust_gpu_delta_percent": -8.807234019858612e-06
+    },
+    {
+      "seed": 45,
+      "reference_mse": 47.854488660740856,
+      "rust_cpu_mse": 47.854483362007144,
+      "rust_gpu_mse": 47.85448358771801,
+      "rust_cpu_delta_percent": -1.1072594985339634e-05,
+      "rust_gpu_delta_percent": -1.0600934186033584e-05
+    },
+    {
+      "seed": 46,
+      "reference_mse": 47.855701770710944,
+      "rust_cpu_mse": 47.855698798179624,
+      "rust_gpu_mse": 47.855697765517235,
+      "rust_cpu_delta_percent": -6.211446512693897e-06,
+      "rust_gpu_delta_percent": -8.369313497791353e-06
+    },
+    {
+      "seed": 47,
+      "reference_mse": 47.80813701936007,
+      "rust_cpu_mse": 47.80813299598694,
+      "rust_gpu_mse": 47.808135348117354,
+      "rust_cpu_delta_percent": -8.415665997407729e-06,
+      "rust_gpu_delta_percent": -3.4957285843795205e-06
+    },
+    {
+      "seed": 48,
+      "reference_mse": 47.8832367474556,
+      "rust_cpu_mse": 47.88323485507965,
+      "rust_gpu_mse": 47.88323270425796,
+      "rust_cpu_delta_percent": -3.952063554191199e-06,
+      "rust_gpu_delta_percent": -8.443868693142065e-06
+    },
+    {
+      "seed": 49,
+      "reference_mse": 47.83243785803318,
+      "rust_cpu_mse": 47.83243170623779,
+      "rust_gpu_mse": 47.83243456366062,
+      "rust_cpu_delta_percent": -1.2861137055342198e-05,
+      "rust_gpu_delta_percent": -6.887318959591937e-06
+    },
+    {
+      "seed": 50,
+      "reference_mse": 47.86995897228718,
+      "rust_cpu_mse": 47.86995494556427,
+      "rust_gpu_mse": 47.869956328344344,
+      "rust_cpu_delta_percent": -8.411795204832373e-06,
+      "rust_gpu_delta_percent": -5.5231775708541875e-06
+    },
+    {
+      "seed": 51,
+      "reference_mse": 47.84214129827023,
+      "rust_cpu_mse": 47.8421388961792,
+      "rust_gpu_mse": 47.84213923215866,
+      "rust_cpu_delta_percent": -5.020868554250768e-06,
+      "rust_gpu_delta_percent": -4.318601787289822e-06
+    },
+    {
+      "seed": 52,
+      "reference_mse": 47.83423855688572,
+      "rust_cpu_mse": 47.83423260345459,
+      "rust_gpu_mse": 47.83423340969086,
+      "rust_cpu_delta_percent": -1.2445961961038421e-05,
+      "rust_gpu_delta_percent": -1.0760482482830014e-05
+    },
+    {
+      "seed": 53,
+      "reference_mse": 47.85916562790871,
+      "rust_cpu_mse": 47.85916381721496,
+      "rust_gpu_mse": 47.8591632254839,
+      "rust_cpu_delta_percent": -3.7833792543295885e-06,
+      "rust_gpu_delta_percent": -5.019779969472893e-06
+    },
+    {
+      "seed": 54,
+      "reference_mse": 47.8543904835701,
+      "rust_cpu_mse": 47.85438722724915,
+      "rust_gpu_mse": 47.854387544441224,
+      "rust_cpu_delta_percent": -6.804644081537248e-06,
+      "rust_gpu_delta_percent": -6.1418165553384085e-06
+    },
+    {
+      "seed": 55,
+      "reference_mse": 47.89702330496311,
+      "rust_cpu_mse": 47.897020125961305,
+      "rust_gpu_mse": 47.89702057826519,
+      "rust_cpu_delta_percent": -6.637159444267127e-06,
+      "rust_gpu_delta_percent": -5.692833782156015e-06
+    },
+    {
+      "seed": 56,
+      "reference_mse": 47.851554373431206,
+      "rust_cpu_mse": 47.851550798416135,
+      "rust_gpu_mse": 47.85155133731365,
+      "rust_cpu_delta_percent": -7.4710531761112975e-06,
+      "rust_gpu_delta_percent": -6.344867153895706e-06
+    },
+    {
+      "seed": 57,
+      "reference_mse": 47.86904022536278,
+      "rust_cpu_mse": 47.86903826408386,
+      "rust_gpu_mse": 47.86904023916721,
+      "rust_cpu_delta_percent": -4.09717618721217e-06,
+      "rust_gpu_delta_percent": 2.8837909837875486e-08
+    },
+    {
+      "seed": 58,
+      "reference_mse": 47.8342918671608,
+      "rust_cpu_mse": 47.83428973674774,
+      "rust_gpu_mse": 47.83429029836655,
+      "rust_cpu_delta_percent": -4.453735957810068e-06,
+      "rust_gpu_delta_percent": -3.279643523423914e-06
+    },
+    {
+      "seed": 59,
+      "reference_mse": 47.85082847454548,
+      "rust_cpu_mse": 47.850824801635746,
+      "rust_gpu_mse": 47.85082447755337,
+      "rust_cpu_delta_percent": -7.675749513769148e-06,
+      "rust_gpu_delta_percent": -8.353025937601899e-06
+    },
+    {
+      "seed": 60,
+      "reference_mse": 47.86739512455463,
+      "rust_cpu_mse": 47.86739095191955,
+      "rust_gpu_mse": 47.86738931639194,
+      "rust_cpu_delta_percent": -8.717071542374555e-06,
+      "rust_gpu_delta_percent": -1.2133859961238613e-05
+    },
+    {
+      "seed": 61,
+      "reference_mse": 47.806971180129054,
+      "rust_cpu_mse": 47.8069683177948,
+      "rust_gpu_mse": 47.80696964726448,
+      "rust_cpu_delta_percent": -5.987273787866343e-06,
+      "rust_gpu_delta_percent": -3.2063620314382035e-06
+    },
+    {
+      "seed": 62,
+      "reference_mse": 47.83930800511837,
+      "rust_cpu_mse": 47.8393073600769,
+      "rust_gpu_mse": 47.83930666613579,
+      "rust_cpu_delta_percent": -1.3483503313871381e-06,
+      "rust_gpu_delta_percent": -2.7989171091924447e-06
+    },
+    {
+      "seed": 63,
+      "reference_mse": 47.85929543247223,
+      "rust_cpu_mse": 47.8592927898407,
+      "rust_gpu_mse": 47.859291369235514,
+      "rust_cpu_delta_percent": -5.5216682670611306e-06,
+      "rust_gpu_delta_percent": -8.489963509994425e-06
+    },
+    {
+      "seed": 64,
+      "reference_mse": 47.85627849736213,
+      "rust_cpu_mse": 47.85627393321991,
+      "rust_gpu_mse": 47.85627567341328,
+      "rust_cpu_delta_percent": -9.537185852170893e-06,
+      "rust_gpu_delta_percent": -5.9008952280059646e-06
+    },
+    {
+      "seed": 65,
+      "reference_mse": 47.84889041690826,
+      "rust_cpu_mse": 47.848888162994385,
+      "rust_gpu_mse": 47.84888813476562,
+      "rust_cpu_delta_percent": -4.710483059167103e-06,
+      "rust_gpu_delta_percent": -4.769478700872298e-06
+    },
+    {
+      "seed": 66,
+      "reference_mse": 47.87439545769691,
+      "rust_cpu_mse": 47.87439054698944,
+      "rust_gpu_mse": 47.87439286295176,
+      "rust_cpu_delta_percent": -1.0257481952713476e-05,
+      "rust_gpu_delta_percent": -5.41990166080808e-06
+    },
+    {
+      "seed": 67,
+      "reference_mse": 47.85535437719822,
+      "rust_cpu_mse": 47.855351537322996,
+      "rust_gpu_mse": 47.85535004502535,
+      "rust_cpu_delta_percent": -5.93428940431906e-06,
+      "rust_gpu_delta_percent": -9.052639826645503e-06
+    },
+    {
+      "seed": 68,
+      "reference_mse": 47.890579682922365,
+      "rust_cpu_mse": 47.890576204109195,
+      "rust_gpu_mse": 47.89057561686039,
+      "rust_cpu_delta_percent": -7.264086576697082e-06,
+      "rust_gpu_delta_percent": -8.490316893983163e-06
+    },
+    {
+      "seed": 69,
+      "reference_mse": 47.82818755409718,
+      "rust_cpu_mse": 47.82818584136963,
+      "rust_gpu_mse": 47.82818579936028,
+      "rust_cpu_delta_percent": -3.581000307395499e-06,
+      "rust_gpu_delta_percent": -3.6688341920054768e-06
+    },
+    {
+      "seed": 70,
+      "reference_mse": 47.93047592070103,
+      "rust_cpu_mse": 47.930471308135985,
+      "rust_gpu_mse": 47.93047431986332,
+      "rust_cpu_delta_percent": -9.623449281903618e-06,
+      "rust_gpu_delta_percent": -3.3399161547542633e-06
+    },
+    {
+      "seed": 71,
+      "reference_mse": 47.865539281713964,
+      "rust_cpu_mse": 47.865535858345034,
+      "rust_gpu_mse": 47.86553498373031,
+      "rust_cpu_delta_percent": -7.152053405068415e-06,
+      "rust_gpu_delta_percent": -8.979285970323048e-06
+    },
+    {
+      "seed": 72,
+      "reference_mse": 47.81565395380259,
+      "rust_cpu_mse": 47.815651206970216,
+      "rust_gpu_mse": 47.815649873268605,
+      "rust_cpu_delta_percent": -5.744629938408963e-06,
+      "rust_gpu_delta_percent": -8.533887219108749e-06
+    },
+    {
+      "seed": 73,
+      "reference_mse": 47.832566726994514,
+      "rust_cpu_mse": 47.83256495532989,
+      "rust_gpu_mse": 47.832563353967664,
+      "rust_cpu_delta_percent": -3.7038878408779397e-06,
+      "rust_gpu_delta_percent": -7.051737094254662e-06
+    },
+    {
+      "seed": 74,
+      "reference_mse": 47.89930471386909,
+      "rust_cpu_mse": 47.89930146522522,
+      "rust_gpu_mse": 47.8993027885437,
+      "rust_cpu_delta_percent": -6.782235961733107e-06,
+      "rust_gpu_delta_percent": -4.019526800291828e-06
+    },
+    {
+      "seed": 75,
+      "reference_mse": 47.9246531570673,
+      "rust_cpu_mse": 47.92464926815033,
+      "rust_gpu_mse": 47.92465065836907,
+      "rust_cpu_delta_percent": -8.114648120116641e-06,
+      "rust_gpu_delta_percent": -5.213805553960782e-06
+    },
+    {
+      "seed": 76,
+      "reference_mse": 47.874118149268625,
+      "rust_cpu_mse": 47.874116820526126,
+      "rust_gpu_mse": 47.87411624082327,
+      "rust_cpu_delta_percent": -2.7754923803691156e-06,
+      "rust_gpu_delta_percent": -3.98638226872805e-06
+    },
+    {
+      "seed": 77,
+      "reference_mse": 47.79223458623886,
+      "rust_cpu_mse": 47.79223176231384,
+      "rust_gpu_mse": 47.79223245317936,
+      "rust_cpu_delta_percent": -5.90875285366721e-06,
+      "rust_gpu_delta_percent": -4.463192648795911e-06
+    },
+    {
+      "seed": 78,
+      "reference_mse": 47.825716368174554,
+      "rust_cpu_mse": 47.82571449394226,
+      "rust_gpu_mse": 47.82571473674774,
+      "rust_cpu_delta_percent": -3.918879709630119e-06,
+      "rust_gpu_delta_percent": -3.4111915847567786e-06
+    },
+    {
+      "seed": 79,
+      "reference_mse": 47.8547742041111,
+      "rust_cpu_mse": 47.85476946773529,
+      "rust_gpu_mse": 47.85476998686791,
+      "rust_cpu_delta_percent": -9.897394548374905e-06,
+      "rust_gpu_delta_percent": -8.812586127504574e-06
+    },
+    {
+      "seed": 80,
+      "reference_mse": 47.74867616877556,
+      "rust_cpu_mse": 47.74867363395691,
+      "rust_gpu_mse": 47.748672630381584,
+      "rust_cpu_delta_percent": -5.308667905268294e-06,
+      "rust_gpu_delta_percent": -7.410454616607609e-06
+    },
+    {
+      "seed": 81,
+      "reference_mse": 47.84724878761768,
+      "rust_cpu_mse": 47.84724725112915,
+      "rust_gpu_mse": 47.84724464021921,
+      "rust_cpu_delta_percent": -3.211236954125951e-06,
+      "rust_gpu_delta_percent": -8.667997797306981e-06
+    },
+    {
+      "seed": 82,
+      "reference_mse": 47.87465458734035,
+      "rust_cpu_mse": 47.874651109313966,
+      "rust_gpu_mse": 47.874651130437854,
+      "rust_cpu_delta_percent": -7.2648594917623655e-06,
+      "rust_gpu_delta_percent": -7.220736164548214e-06
+    },
+    {
+      "seed": 83,
+      "reference_mse": 47.79637724456787,
+      "rust_cpu_mse": 47.79637278594971,
+      "rust_gpu_mse": 47.796373879551886,
+      "rust_cpu_delta_percent": -9.32836006217741e-06,
+      "rust_gpu_delta_percent": -7.040315974649047e-06
+    },
+    {
+      "seed": 84,
+      "reference_mse": 47.93088054183722,
+      "rust_cpu_mse": 47.930875104522705,
+      "rust_gpu_mse": 47.93087503640652,
+      "rust_cpu_delta_percent": -1.1344073902463947e-05,
+      "rust_gpu_delta_percent": -1.1486187267983894e-05
+    },
+    {
+      "seed": 85,
+      "reference_mse": 47.85239617934227,
+      "rust_cpu_mse": 47.8523941986084,
+      "rust_gpu_mse": 47.852394798779486,
+      "rust_cpu_delta_percent": -4.139257447910438e-06,
+      "rust_gpu_delta_percent": -2.8850442146399757e-06
+    },
+    {
+      "seed": 86,
+      "reference_mse": 47.8741031673193,
+      "rust_cpu_mse": 47.87409966144562,
+      "rust_gpu_mse": 47.87410088927746,
+      "rust_cpu_delta_percent": -7.323110928769694e-06,
+      "rust_gpu_delta_percent": -4.7584010731682724e-06
+    },
+    {
+      "seed": 87,
+      "reference_mse": 47.87740004012585,
+      "rust_cpu_mse": 47.87739665298462,
+      "rust_gpu_mse": 47.8773974036932,
+      "rust_cpu_delta_percent": -7.074613961322029e-06,
+      "rust_gpu_delta_percent": -5.50663287191e-06
+    },
+    {
+      "seed": 88,
+      "reference_mse": 47.79010905561447,
+      "rust_cpu_mse": 47.790106341934205,
+      "rust_gpu_mse": 47.79010623121262,
+      "rust_cpu_delta_percent": -5.678330350367133e-06,
+      "rust_gpu_delta_percent": -5.910013411991599e-06
+    },
+    {
+      "seed": 89,
+      "reference_mse": 47.87156443707943,
+      "rust_cpu_mse": 47.87156251163483,
+      "rust_gpu_mse": 47.87156174600124,
+      "rust_cpu_delta_percent": -4.022105026812994e-06,
+      "rust_gpu_delta_percent": -5.621454446380625e-06
+    },
+    {
+      "seed": 90,
+      "reference_mse": 47.892312922906875,
+      "rust_cpu_mse": 47.89230803413391,
+      "rust_gpu_mse": 47.892307565164565,
+      "rust_cpu_delta_percent": -1.0207844780563136e-05,
+      "rust_gpu_delta_percent": -1.1187061099704465e-05
+    },
+    {
+      "seed": 91,
+      "reference_mse": 47.865087732076645,
+      "rust_cpu_mse": 47.865085208320615,
+      "rust_gpu_mse": 47.86508415620327,
+      "rust_cpu_delta_percent": -5.272644743037347e-06,
+      "rust_gpu_delta_percent": -7.470733986991718e-06
+    },
+    {
+      "seed": 92,
+      "reference_mse": 47.874283202552796,
+      "rust_cpu_mse": 47.87428105792999,
+      "rust_gpu_mse": 47.87428118005991,
+      "rust_cpu_delta_percent": -4.479696946724232e-06,
+      "rust_gpu_delta_percent": -4.2245914766425585e-06
+    },
+    {
+      "seed": 93,
+      "reference_mse": 47.86269044930935,
+      "rust_cpu_mse": 47.86268830490112,
+      "rust_gpu_mse": 47.862687632679936,
+      "rust_cpu_delta_percent": -4.480333648526624e-06,
+      "rust_gpu_delta_percent": -5.8848121264887254e-06
+    },
+    {
+      "seed": 94,
+      "reference_mse": 47.8504192104578,
+      "rust_cpu_mse": 47.85041435165405,
+      "rust_gpu_mse": 47.850416647458076,
+      "rust_cpu_delta_percent": -1.0154150853480814e-05,
+      "rust_gpu_delta_percent": -5.356274335177602e-06
+    },
+    {
+      "seed": 95,
+      "reference_mse": 47.804978885936734,
+      "rust_cpu_mse": 47.80497522354126,
+      "rust_gpu_mse": 47.80497421352863,
+      "rust_cpu_delta_percent": -7.661117229496028e-06,
+      "rust_gpu_delta_percent": -9.773894293907404e-06
+    },
+    {
+      "seed": 96,
+      "reference_mse": 47.800407378220555,
+      "rust_cpu_mse": 47.80040227012634,
+      "rust_gpu_mse": 47.80040259170532,
+      "rust_cpu_delta_percent": -1.0686298490547586e-05,
+      "rust_gpu_delta_percent": -1.0013544859965862e-05
+    },
+    {
+      "seed": 97,
+      "reference_mse": 47.82621865842342,
+      "rust_cpu_mse": 47.82621514148712,
+      "rust_gpu_mse": 47.82621470353603,
+      "rust_cpu_delta_percent": -7.353573838742022e-06,
+      "rust_gpu_delta_percent": -8.269287221640553e-06
+    },
+    {
+      "seed": 98,
+      "reference_mse": 47.84452418637276,
+      "rust_cpu_mse": 47.84452314224243,
+      "rust_gpu_mse": 47.84452278063297,
+      "rust_cpu_delta_percent": -2.1823402973630834e-06,
+      "rust_gpu_delta_percent": -2.9381414301532516e-06
+    },
+    {
+      "seed": 99,
+      "reference_mse": 47.87333476381302,
+      "rust_cpu_mse": 47.873332084655765,
+      "rust_gpu_mse": 47.87333404146433,
+      "rust_cpu_delta_percent": -5.596345586944551e-06,
+      "rust_gpu_delta_percent": -1.5088748028802001e-06
+    },
+    {
+      "seed": 100,
+      "reference_mse": 47.7997019323349,
+      "rust_cpu_mse": 47.79969911880493,
+      "rust_gpu_mse": 47.79969922668934,
+      "rust_cpu_delta_percent": -5.8860826657181065e-06,
+      "rust_gpu_delta_percent": -5.660381652283775e-06
+    },
+    {
+      "seed": 101,
+      "reference_mse": 47.950352987861635,
+      "rust_cpu_mse": 47.95035076885223,
+      "rust_gpu_mse": 47.95035074951649,
+      "rust_cpu_delta_percent": -4.6277227716551295e-06,
+      "rust_gpu_delta_percent": -4.668047270950382e-06
+    },
+    {
+      "seed": 102,
+      "reference_mse": 47.84684524924755,
+      "rust_cpu_mse": 47.84684119358063,
+      "rust_gpu_mse": 47.84684178528786,
+      "rust_cpu_delta_percent": -8.476351787134462e-06,
+      "rust_gpu_delta_percent": -7.239682520143731e-06
+    },
+    {
+      "seed": 103,
+      "reference_mse": 47.86627956109047,
+      "rust_cpu_mse": 47.866275993728635,
+      "rust_gpu_mse": 47.86627598829269,
+      "rust_cpu_delta_percent": -7.4527660598455725e-06,
+      "rust_gpu_delta_percent": -7.464122575573384e-06
+    },
+    {
+      "seed": 104,
+      "reference_mse": 47.83098294254541,
+      "rust_cpu_mse": 47.8309765329361,
+      "rust_gpu_mse": 47.83097703299522,
+      "rust_cpu_delta_percent": -1.3400538556584962e-05,
+      "rust_gpu_delta_percent": -1.2355067413594156e-05
+    },
+    {
+      "seed": 105,
+      "reference_mse": 47.81442985470295,
+      "rust_cpu_mse": 47.814426256752014,
+      "rust_gpu_mse": 47.81442620294094,
+      "rust_cpu_delta_percent": -7.524822420723609e-06,
+      "rust_gpu_delta_percent": -7.637363907964101e-06
+    },
+    {
+      "seed": 106,
+      "reference_mse": 47.85110987985134,
+      "rust_cpu_mse": 47.85110594921112,
+      "rust_gpu_mse": 47.85110644471645,
+      "rust_cpu_delta_percent": -8.214313595988898e-06,
+      "rust_gpu_delta_percent": -7.178798777651707e-06
+    },
+    {
+      "seed": 107,
+      "reference_mse": 47.83636756653786,
+      "rust_cpu_mse": 47.83636422328949,
+      "rust_gpu_mse": 47.83636577593088,
+      "rust_cpu_delta_percent": -6.98892607120527e-06,
+      "rust_gpu_delta_percent": -3.7431917787600355e-06
+    },
+    {
+      "seed": 108,
+      "reference_mse": 47.862689982056615,
+      "rust_cpu_mse": 47.862686239624026,
+      "rust_gpu_mse": 47.862687335157396,
+      "rust_cpu_delta_percent": -7.81910208802472e-06,
+      "rust_gpu_delta_percent": -5.530193181169096e-06
+    },
+    {
+      "seed": 109,
+      "reference_mse": 47.871503080892566,
+      "rust_cpu_mse": 47.87149813289642,
+      "rust_gpu_mse": 47.87149903798103,
+      "rust_cpu_delta_percent": -1.0335994959920214e-05,
+      "rust_gpu_delta_percent": -8.445340704543725e-06
+    },
+    {
+      "seed": 110,
+      "reference_mse": 47.85778166372776,
+      "rust_cpu_mse": 47.857778427124025,
+      "rust_gpu_mse": 47.85777965040207,
+      "rust_cpu_delta_percent": -6.762962312389931e-06,
+      "rust_gpu_delta_percent": -4.206893056135641e-06
+    },
+    {
+      "seed": 111,
+      "reference_mse": 47.826937184095385,
+      "rust_cpu_mse": 47.82693273086548,
+      "rust_gpu_mse": 47.8269323764801,
+      "rust_cpu_delta_percent": -9.311133364331425e-06,
+      "rust_gpu_delta_percent": -1.0052107801694632e-05
+    },
+    {
+      "seed": 112,
+      "reference_mse": 47.85451592769623,
+      "rust_cpu_mse": 47.85451267223358,
+      "rust_gpu_mse": 47.85451251518727,
+      "rust_cpu_delta_percent": -6.80283267495696e-06,
+      "rust_gpu_delta_percent": -7.131007162541891e-06
+    },
+    {
+      "seed": 113,
+      "reference_mse": 47.8493565959096,
+      "rust_cpu_mse": 47.84935278930664,
+      "rust_gpu_mse": 47.84935208051205,
+      "rust_cpu_delta_percent": -7.955390046721078e-06,
+      "rust_gpu_delta_percent": -9.436694392572775e-06
+    },
+    {
+      "seed": 114,
+      "reference_mse": 47.8774718621254,
+      "rust_cpu_mse": 47.8774699558258,
+      "rust_gpu_mse": 47.87746859593391,
+      "rust_cpu_delta_percent": -3.981621254922629e-06,
+      "rust_gpu_delta_percent": -6.8219798476931715e-06
+    },
+    {
+      "seed": 115,
+      "reference_mse": 47.88459796652794,
+      "rust_cpu_mse": 47.88459523963928,
+      "rust_gpu_mse": 47.884594597530366,
+      "rust_cpu_delta_percent": -5.694709315218205e-06,
+      "rust_gpu_delta_percent": -7.035660143372979e-06
+    },
+    {
+      "seed": 116,
+      "reference_mse": 47.86368104236126,
+      "rust_cpu_mse": 47.86367811717987,
+      "rust_gpu_mse": 47.86367998703718,
+      "rust_cpu_delta_percent": -6.111484363024999e-06,
+      "rust_gpu_delta_percent": -2.204853566389886e-06
+    },
+    {
+      "seed": 117,
+      "reference_mse": 47.8295279788971,
+      "rust_cpu_mse": 47.8295234046936,
+      "rust_gpu_mse": 47.829523538005354,
+      "rust_cpu_delta_percent": -9.563555580793803e-06,
+      "rust_gpu_delta_percent": -9.284832891420791e-06
+    },
+    {
+      "seed": 118,
+      "reference_mse": 47.83102165322304,
+      "rust_cpu_mse": 47.831017682266236,
+      "rust_gpu_mse": 47.831018088698386,
+      "rust_cpu_delta_percent": -8.302053078335092e-06,
+      "rust_gpu_delta_percent": -7.452328076862358e-06
+    },
+    {
+      "seed": 119,
+      "reference_mse": 47.8826641299963,
+      "rust_cpu_mse": 47.88266166095734,
+      "rust_gpu_mse": 47.88266112565994,
+      "rust_cpu_delta_percent": -5.1564360670219855e-06,
+      "rust_gpu_delta_percent": -6.274371755488062e-06
+    },
+    {
+      "seed": 120,
+      "reference_mse": 47.85118496170044,
+      "rust_cpu_mse": 47.85118223381043,
+      "rust_gpu_mse": 47.85118305718899,
+      "rust_cpu_delta_percent": -5.700778393791239e-06,
+      "rust_gpu_delta_percent": -3.980071661136009e-06
+    },
+    {
+      "seed": 121,
+      "reference_mse": 47.853322971510885,
+      "rust_cpu_mse": 47.85332030735016,
+      "rust_gpu_mse": 47.853319953775404,
+      "rust_cpu_delta_percent": -5.56734738310638e-06,
+      "rust_gpu_delta_percent": -6.306219280105552e-06
+    },
+    {
+      "seed": 122,
+      "reference_mse": 47.88177446094751,
+      "rust_cpu_mse": 47.88177098255157,
+      "rust_gpu_mse": 47.88177175537348,
+      "rust_cpu_delta_percent": -7.264551027397204e-06,
+      "rust_gpu_delta_percent": -5.650530010559152e-06
+    },
+    {
+      "seed": 123,
+      "reference_mse": 47.87448079490662,
+      "rust_cpu_mse": 47.874478237533566,
+      "rust_gpu_mse": 47.87447877979279,
+      "rust_cpu_delta_percent": -5.341829323324276e-06,
+      "rust_gpu_delta_percent": -4.209160697765668e-06
+    },
+    {
+      "seed": 124,
+      "reference_mse": 47.876023303747175,
+      "rust_cpu_mse": 47.876018223953245,
+      "rust_gpu_mse": 47.87601895985603,
+      "rust_cpu_delta_percent": -1.0610308831537907e-05,
+      "rust_gpu_delta_percent": -9.073207929422011e-06
+    },
+    {
+      "seed": 125,
+      "reference_mse": 47.904847533082965,
+      "rust_cpu_mse": 47.904845304870605,
+      "rust_gpu_mse": 47.904847546625135,
+      "rust_cpu_delta_percent": -4.651329610361188e-06,
+      "rust_gpu_delta_percent": 2.82688983332946e-08
+    },
+    {
+      "seed": 126,
+      "reference_mse": 47.84264363977909,
+      "rust_cpu_mse": 47.842643265724185,
+      "rust_gpu_mse": 47.84264103512764,
+      "rust_cpu_delta_percent": -7.818441449813918e-07,
+      "rust_gpu_delta_percent": -5.44420468706619e-06
+    },
+    {
+      "seed": 127,
+      "reference_mse": 47.83622407488823,
+      "rust_cpu_mse": 47.8362195608139,
+      "rust_gpu_mse": 47.83622023057938,
+      "rust_cpu_delta_percent": -9.436518899619273e-06,
+      "rust_gpu_delta_percent": -8.036396947908031e-06
+    },
+    {
+      "seed": 128,
+      "reference_mse": 47.86953342342377,
+      "rust_cpu_mse": 47.86952889862061,
+      "rust_gpu_mse": 47.869529222106934,
+      "rust_cpu_delta_percent": -9.452365290485432e-06,
+      "rust_gpu_delta_percent": -8.776598670046099e-06
+    },
+    {
+      "seed": 129,
+      "reference_mse": 47.85354376835823,
+      "rust_cpu_mse": 47.853542206764224,
+      "rust_gpu_mse": 47.853540461111066,
+      "rust_cpu_delta_percent": -3.263277659204533e-06,
+      "rust_gpu_delta_percent": -6.911185468361225e-06
+    },
+    {
+      "seed": 130,
+      "reference_mse": 47.86076316779852,
+      "rust_cpu_mse": 47.860757626724244,
+      "rust_gpu_mse": 47.86075942138434,
+      "rust_cpu_delta_percent": -1.1577488334690855e-05,
+      "rust_gpu_delta_percent": -7.827735981624784e-06
+    },
+    {
+      "seed": 131,
+      "reference_mse": 47.842762806868556,
+      "rust_cpu_mse": 47.84275862197876,
+      "rust_gpu_mse": 47.84275913908482,
+      "rust_cpu_delta_percent": -8.747174184975393e-06,
+      "rust_gpu_delta_percent": -7.666329282507434e-06
+    },
+    {
+      "seed": 132,
+      "reference_mse": 47.845676465833186,
+      "rust_cpu_mse": 47.845674920845035,
+      "rust_gpu_mse": 47.845674540638925,
+      "rust_cpu_delta_percent": -3.2291071372370084e-06,
+      "rust_gpu_delta_percent": -4.023758060078819e-06
+    },
+    {
+      "seed": 133,
+      "reference_mse": 47.83778789851665,
+      "rust_cpu_mse": 47.83778349971771,
+      "rust_gpu_mse": 47.83778452157974,
+      "rust_cpu_delta_percent": -9.195239025761026e-06,
+      "rust_gpu_delta_percent": -7.059141027276894e-06
+    },
+    {
+      "seed": 134,
+      "reference_mse": 47.75250495126247,
+      "rust_cpu_mse": 47.75250496635437,
+      "rust_gpu_mse": 47.752502157735826,
+      "rust_cpu_delta_percent": 3.1604407979557436e-08,
+      "rust_gpu_delta_percent": -5.850010698082997e-06
+    },
+    {
+      "seed": 135,
+      "reference_mse": 47.847609728097915,
+      "rust_cpu_mse": 47.84760696754456,
+      "rust_gpu_mse": 47.847607177090644,
+      "rust_cpu_delta_percent": -5.769469724192788e-06,
+      "rust_gpu_delta_percent": -5.3315249881613624e-06
+    },
+    {
+      "seed": 136,
+      "reference_mse": 47.88181872932911,
+      "rust_cpu_mse": 47.881817103767396,
+      "rust_gpu_mse": 47.8818181956768,
+      "rust_cpu_delta_percent": -3.3949456357262875e-06,
+      "rust_gpu_delta_percent": -1.1145197209572189e-06
+    },
+    {
+      "seed": 137,
+      "reference_mse": 47.82644992880821,
+      "rust_cpu_mse": 47.82644676094055,
+      "rust_gpu_mse": 47.82644772286415,
+      "rust_cpu_delta_percent": -6.623673021177723e-06,
+      "rust_gpu_delta_percent": -4.61239347826492e-06
+    },
+    {
+      "seed": 138,
+      "reference_mse": 47.88203060352802,
+      "rust_cpu_mse": 47.882026039886476,
+      "rust_gpu_mse": 47.882028376841546,
+      "rust_cpu_delta_percent": -9.53101088052577e-06,
+      "rust_gpu_delta_percent": -4.650359330948817e-06
+    },
+    {
+      "seed": 139,
+      "reference_mse": 47.85545549625159,
+      "rust_cpu_mse": 47.855452346229555,
+      "rust_gpu_mse": 47.85545111340284,
+      "rust_cpu_delta_percent": -6.582367673146905e-06,
+      "rust_gpu_delta_percent": -9.158514313600818e-06
+    },
+    {
+      "seed": 140,
+      "reference_mse": 47.827769057512285,
+      "rust_cpu_mse": 47.82776447544098,
+      "rust_gpu_mse": 47.8277663828373,
+      "rust_cpu_delta_percent": -9.580357596128408e-06,
+      "rust_gpu_delta_percent": -5.592305563073552e-06
+    },
+    {
+      "seed": 141,
+      "reference_mse": 47.8287332110405,
+      "rust_cpu_mse": 47.82873059215546,
+      "rust_gpu_mse": 47.82872987265587,
+      "rust_cpu_delta_percent": -5.4755475709100665e-06,
+      "rust_gpu_delta_percent": -6.97987256881305e-06
+    },
+    {
+      "seed": 142,
+      "reference_mse": 47.832375196766854,
+      "rust_cpu_mse": 47.83237230854034,
+      "rust_gpu_mse": 47.832370693731306,
+      "rust_cpu_delta_percent": -6.038225153215393e-06,
+      "rust_gpu_delta_percent": -9.414200174973075e-06
+    },
+    {
+      "seed": 143,
+      "reference_mse": 47.858609942269325,
+      "rust_cpu_mse": 47.85860529537201,
+      "rust_gpu_mse": 47.85860717716217,
+      "rust_cpu_delta_percent": -9.709637038834984e-06,
+      "rust_gpu_delta_percent": -5.7776587292224235e-06
+    },
+    {
+      "seed": 144,
+      "reference_mse": 47.75236303122043,
+      "rust_cpu_mse": 47.752361351203916,
+      "rust_gpu_mse": 47.75236204993725,
+      "rust_cpu_delta_percent": -3.518185087703074e-06,
+      "rust_gpu_delta_percent": -2.054941627971374e-06
+    },
+    {
+      "seed": 145,
+      "reference_mse": 47.821737989234926,
+      "rust_cpu_mse": 47.8217360578537,
+      "rust_gpu_mse": 47.82173658187389,
+      "rust_cpu_delta_percent": -4.038709822129505e-06,
+      "rust_gpu_delta_percent": -2.942931587313069e-06
+    },
+    {
+      "seed": 146,
+      "reference_mse": 47.83820384209156,
+      "rust_cpu_mse": 47.838199889183045,
+      "rust_gpu_mse": 47.83820043437481,
+      "rust_cpu_delta_percent": -8.26307887669131e-06,
+      "rust_gpu_delta_percent": -7.123421186250312e-06
+    },
+    {
+      "seed": 147,
+      "reference_mse": 47.83162009851932,
+      "rust_cpu_mse": 47.83161738243103,
+      "rust_gpu_mse": 47.8316186694622,
+      "rust_cpu_delta_percent": -5.6784367541418135e-06,
+      "rust_gpu_delta_percent": -2.987682867772179e-06
+    },
+    {
+      "seed": 148,
+      "reference_mse": 47.83644001214504,
+      "rust_cpu_mse": 47.836434370803836,
+      "rust_gpu_mse": 47.83643527743816,
+      "rust_cpu_delta_percent": -1.1792978749092242e-05,
+      "rust_gpu_delta_percent": -9.89769907144833e-06
+    },
+    {
+      "seed": 149,
+      "reference_mse": 47.87422671035528,
+      "rust_cpu_mse": 47.874224111938474,
+      "rust_gpu_mse": 47.87422228735685,
+      "rust_cpu_delta_percent": -5.427590132889293e-06,
+      "rust_gpu_delta_percent": -9.238788245546914e-06
+    },
+    {
+      "seed": 150,
+      "reference_mse": 47.831969927001,
+      "rust_cpu_mse": 47.831967316627505,
+      "rust_gpu_mse": 47.83196859440803,
+      "rust_cpu_delta_percent": -5.457382368234676e-06,
+      "rust_gpu_delta_percent": -2.7859880513680935e-06
+    },
+    {
+      "seed": 151,
+      "reference_mse": 47.901757210063934,
+      "rust_cpu_mse": 47.901754359054564,
+      "rust_gpu_mse": 47.9017547753334,
+      "rust_cpu_delta_percent": -5.951784520785708e-06,
+      "rust_gpu_delta_percent": -5.082758280927635e-06
+    },
+    {
+      "seed": 152,
+      "reference_mse": 47.89444728522301,
+      "rust_cpu_mse": 47.894445067596436,
+      "rust_gpu_mse": 47.89444393992424,
+      "rust_cpu_delta_percent": -4.630237315783603e-06,
+      "rust_gpu_delta_percent": -6.984731970582914e-06
+    },
+    {
+      "seed": 153,
+      "reference_mse": 47.899827326250076,
+      "rust_cpu_mse": 47.89982464294434,
+      "rust_gpu_mse": 47.89982643903494,
+      "rust_cpu_delta_percent": -5.601911090558076e-06,
+      "rust_gpu_delta_percent": -1.8522303468770929e-06
+    },
+    {
+      "seed": 154,
+      "reference_mse": 47.83838407580853,
+      "rust_cpu_mse": 47.83837934913635,
+      "rust_gpu_mse": 47.83838010497093,
+      "rust_cpu_delta_percent": -9.880501328218827e-06,
+      "rust_gpu_delta_percent": -8.300526188609325e-06
+    },
+    {
+      "seed": 155,
+      "reference_mse": 47.80259936692715,
+      "rust_cpu_mse": 47.80259623527527,
+      "rust_gpu_mse": 47.802594031596186,
+      "rust_cpu_delta_percent": -6.551216713557295e-06,
+      "rust_gpu_delta_percent": -1.1161173307794314e-05
+    },
+    {
+      "seed": 156,
+      "reference_mse": 47.80411857286692,
+      "rust_cpu_mse": 47.80411595039368,
+      "rust_gpu_mse": 47.80411738097668,
+      "rust_cpu_delta_percent": -5.485873011412679e-06,
+      "rust_gpu_delta_percent": -2.4932794051579776e-06
+    },
+    {
+      "seed": 157,
+      "reference_mse": 47.85041363079548,
+      "rust_cpu_mse": 47.850409720420835,
+      "rust_gpu_mse": 47.85041199736595,
+      "rust_cpu_delta_percent": -8.172081178425827e-06,
+      "rust_gpu_delta_percent": -3.41361631184256e-06
+    },
+    {
+      "seed": 158,
+      "reference_mse": 47.89430168056488,
+      "rust_cpu_mse": 47.894300208473204,
+      "rust_gpu_mse": 47.8942977050066,
+      "rust_cpu_delta_percent": -3.073625931548918e-06,
+      "rust_gpu_delta_percent": -8.300691600737764e-06
+    },
+    {
+      "seed": 159,
+      "reference_mse": 47.80066880216599,
+      "rust_cpu_mse": 47.80066578826904,
+      "rust_gpu_mse": 47.80066520938873,
+      "rust_cpu_delta_percent": -6.305135513695603e-06,
+      "rust_gpu_delta_percent": -7.51616524574672e-06
+    },
+    {
+      "seed": 160,
+      "reference_mse": 47.8467801748991,
+      "rust_cpu_mse": 47.846779169464114,
+      "rust_gpu_mse": 47.84677749321461,
+      "rust_cpu_delta_percent": -2.101363949513768e-06,
+      "rust_gpu_delta_percent": -5.604733444020127e-06
+    },
+    {
+      "seed": 161,
+      "reference_mse": 47.82120738141537,
+      "rust_cpu_mse": 47.82120433044434,
+      "rust_gpu_mse": 47.82120338470936,
+      "rust_cpu_delta_percent": -6.379953998436605e-06,
+      "rust_gpu_delta_percent": -8.35760164408228e-06
+    },
+    {
+      "seed": 162,
+      "reference_mse": 47.88179744408131,
+      "rust_cpu_mse": 47.881795244979855,
+      "rust_gpu_mse": 47.88179390091896,
+      "rust_cpu_delta_percent": -4.592771307709853e-06,
+      "rust_gpu_delta_percent": -7.399810653119232e-06
+    },
+    {
+      "seed": 163,
+      "reference_mse": 47.87112468082905,
+      "rust_cpu_mse": 47.871120973205564,
+      "rust_gpu_mse": 47.87112219693661,
+      "rust_cpu_delta_percent": -7.745010188742185e-06,
+      "rust_gpu_delta_percent": -5.188707086212219e-06
+    },
+    {
+      "seed": 164,
+      "reference_mse": 47.90721879694462,
+      "rust_cpu_mse": 47.90721440067291,
+      "rust_gpu_mse": 47.907214951491355,
+      "rust_cpu_delta_percent": -9.176637294494583e-06,
+      "rust_gpu_delta_percent": -8.026876452404963e-06
+    },
+    {
+      "seed": 165,
+      "reference_mse": 47.87358270280361,
+      "rust_cpu_mse": 47.873576419258114,
+      "rust_gpu_mse": 47.8735785045147,
+      "rust_cpu_delta_percent": -1.3125287767756788e-05,
+      "rust_gpu_delta_percent": -8.769531489871696e-06
+    },
+    {
+      "seed": 166,
+      "reference_mse": 47.84568779456615,
+      "rust_cpu_mse": 47.84568551330566,
+      "rust_gpu_mse": 47.84568562116623,
+      "rust_cpu_delta_percent": -4.767954220330495e-06,
+      "rust_gpu_delta_percent": -4.54251996018229e-06
+    },
+    {
+      "seed": 167,
+      "reference_mse": 47.88903085426092,
+      "rust_cpu_mse": 47.889029682540894,
+      "rust_gpu_mse": 47.88902789978981,
+      "rust_cpu_delta_percent": -2.4467399106775645e-06,
+      "rust_gpu_delta_percent": -6.169410948775322e-06
+    },
+    {
+      "seed": 168,
+      "reference_mse": 47.82199434173107,
+      "rust_cpu_mse": 47.82199234237671,
+      "rust_gpu_mse": 47.82199111534357,
+      "rust_cpu_delta_percent": -4.1808259743092435e-06,
+      "rust_gpu_delta_percent": -6.746660285994466e-06
+    },
+    {
+      "seed": 169,
+      "reference_mse": 47.803724713146686,
+      "rust_cpu_mse": 47.80372289199829,
+      "rust_gpu_mse": 47.8037238041997,
+      "rust_cpu_delta_percent": -3.8096370169604654e-06,
+      "rust_gpu_delta_percent": -1.901414570237847e-06
+    },
+    {
+      "seed": 170,
+      "reference_mse": 47.79673412907123,
+      "rust_cpu_mse": 47.796731789016725,
+      "rust_gpu_mse": 47.796731094908715,
+      "rust_cpu_delta_percent": -4.895846028585282e-06,
+      "rust_gpu_delta_percent": -6.348054049087892e-06
+    },
+    {
+      "seed": 171,
+      "reference_mse": 47.85749446563721,
+      "rust_cpu_mse": 47.857490959739685,
+      "rust_gpu_mse": 47.857492598176,
+      "rust_cpu_delta_percent": -7.325702200411399e-06,
+      "rust_gpu_delta_percent": -3.902129075417093e-06
+    },
+    {
+      "seed": 172,
+      "reference_mse": 47.82968964236975,
+      "rust_cpu_mse": 47.82968596725464,
+      "rust_gpu_mse": 47.82968809037209,
+      "rust_cpu_delta_percent": -7.683752789588993e-06,
+      "rust_gpu_delta_percent": -3.2448415954178245e-06
+    },
+    {
+      "seed": 173,
+      "reference_mse": 47.8791184350729,
+      "rust_cpu_mse": 47.879115599250795,
+      "rust_gpu_mse": 47.87911540560722,
+      "rust_cpu_delta_percent": -5.922878687503186e-06,
+      "rust_gpu_delta_percent": -6.327321333543523e-06
+    },
+    {
+      "seed": 174,
+      "reference_mse": 47.86370105555058,
+      "rust_cpu_mse": 47.863698670196534,
+      "rust_gpu_mse": 47.8636971196413,
+      "rust_cpu_delta_percent": -4.983638934863421e-06,
+      "rust_gpu_delta_percent": -8.22316116311228e-06
+    },
+    {
+      "seed": 175,
+      "reference_mse": 47.84069513468742,
+      "rust_cpu_mse": 47.84069021110535,
+      "rust_gpu_mse": 47.84068978407383,
+      "rust_cpu_delta_percent": -1.0291619012559039e-05,
+      "rust_gpu_delta_percent": -1.118423044177419e-05
+    },
+    {
+      "seed": 176,
+      "reference_mse": 47.80478869142532,
+      "rust_cpu_mse": 47.804788394927975,
+      "rust_gpu_mse": 47.80478582475185,
+      "rust_cpu_delta_percent": -6.20225204528424e-07,
+      "rust_gpu_delta_percent": -5.996624075077506e-06
+    },
+    {
+      "seed": 177,
+      "reference_mse": 47.77606243507862,
+      "rust_cpu_mse": 47.77605926074982,
+      "rust_gpu_mse": 47.77606012755633,
+      "rust_cpu_delta_percent": -6.644182548587452e-06,
+      "rust_gpu_delta_percent": -4.829871225187077e-06
+    },
+    {
+      "seed": 178,
+      "reference_mse": 47.860343878793714,
+      "rust_cpu_mse": 47.8603405380249,
+      "rust_gpu_mse": 47.860340806674955,
+      "rust_cpu_delta_percent": -6.98024406053932e-06,
+      "rust_gpu_delta_percent": -6.418923281792388e-06
+    },
+    {
+      "seed": 179,
+      "reference_mse": 47.78272693138123,
+      "rust_cpu_mse": 47.78272538986206,
+      "rust_gpu_mse": 47.78272518928051,
+      "rust_cpu_delta_percent": -3.2261012861134475e-06,
+      "rust_gpu_delta_percent": -3.6458796426330764e-06
+    },
+    {
+      "seed": 180,
+      "reference_mse": 47.81573128557205,
+      "rust_cpu_mse": 47.8157266670227,
+      "rust_gpu_mse": 47.815728113460544,
+      "rust_cpu_delta_percent": -9.659058275435228e-06,
+      "rust_gpu_delta_percent": -6.634033233865466e-06
+    },
+    {
+      "seed": 181,
+      "reference_mse": 47.89317713032961,
+      "rust_cpu_mse": 47.89317424030304,
+      "rust_gpu_mse": 47.8931744602561,
+      "rust_cpu_delta_percent": -6.034317923120369e-06,
+      "rust_gpu_delta_percent": -5.575060313400826e-06
+    },
+    {
+      "seed": 182,
+      "reference_mse": 47.88287075242996,
+      "rust_cpu_mse": 47.88286785259247,
+      "rust_gpu_mse": 47.882868835353854,
+      "rust_cpu_delta_percent": -6.056106172103171e-06,
+      "rust_gpu_delta_percent": -4.003678300001923e-06
+    },
+    {
+      "seed": 183,
+      "reference_mse": 47.856993095874785,
+      "rust_cpu_mse": 47.85698953495026,
+      "rust_gpu_mse": 47.85699083342552,
+      "rust_cpu_delta_percent": -7.440761096155768e-06,
+      "rust_gpu_delta_percent": -4.727520719338685e-06
+    },
+    {
+      "seed": 184,
+      "reference_mse": 47.78042425942421,
+      "rust_cpu_mse": 47.78041965560913,
+      "rust_gpu_mse": 47.78041875927448,
+      "rust_cpu_delta_percent": -9.635358311221864e-06,
+      "rust_gpu_delta_percent": -1.1511303654732075e-05
+    },
+    {
+      "seed": 185,
+      "reference_mse": 47.80116764495373,
+      "rust_cpu_mse": 47.801167053604125,
+      "rust_gpu_mse": 47.801167937994,
+      "rust_cpu_delta_percent": -1.2371028423885377e-06,
+      "rust_gpu_delta_percent": 6.130399965442734e-07
+    },
+    {
+      "seed": 186,
+      "reference_mse": 47.83878463332653,
+      "rust_cpu_mse": 47.83877976531983,
+      "rust_gpu_mse": 47.838781681346894,
+      "rust_cpu_delta_percent": -1.0175857811933753e-05,
+      "rust_gpu_delta_percent": -6.170682764761182e-06
+    },
+    {
+      "seed": 187,
+      "reference_mse": 47.84160372133255,
+      "rust_cpu_mse": 47.8416006362915,
+      "rust_gpu_mse": 47.84160034170151,
+      "rust_cpu_delta_percent": -6.448448219842362e-06,
+      "rust_gpu_delta_percent": -7.064209339713301e-06
+    },
+    {
+      "seed": 188,
+      "reference_mse": 47.783193802404405,
+      "rust_cpu_mse": 47.78319126091004,
+      "rust_gpu_mse": 47.7831912722826,
+      "rust_cpu_delta_percent": -5.318803886211754e-06,
+      "rust_gpu_delta_percent": -5.295003546734733e-06
+    },
+    {
+      "seed": 189,
+      "reference_mse": 47.843618491828444,
+      "rust_cpu_mse": 47.84361527900696,
+      "rust_gpu_mse": 47.84361447805166,
+      "rust_cpu_delta_percent": -6.715256040124018e-06,
+      "rust_gpu_delta_percent": -8.389367078809329e-06
+    },
+    {
+      "seed": 190,
+      "reference_mse": 47.92956102762222,
+      "rust_cpu_mse": 47.92955731391907,
+      "rust_gpu_mse": 47.929558376812935,
+      "rust_cpu_delta_percent": -7.748251962258479e-06,
+      "rust_gpu_delta_percent": -5.530635438510956e-06
+    },
+    {
+      "seed": 191,
+      "reference_mse": 47.83936239786148,
+      "rust_cpu_mse": 47.839358183288574,
+      "rust_gpu_mse": 47.83935941730738,
+      "rust_cpu_delta_percent": -8.809843388135619e-06,
+      "rust_gpu_delta_percent": -6.230338267521063e-06
+    },
+    {
+      "seed": 192,
+      "reference_mse": 47.802691273033616,
+      "rust_cpu_mse": 47.80268714351654,
+      "rust_gpu_mse": 47.80268854408264,
+      "rust_cpu_delta_percent": -8.638670678795535e-06,
+      "rust_gpu_delta_percent": -5.708781036783961e-06
+    },
+    {
+      "seed": 193,
+      "reference_mse": 47.836863733148576,
+      "rust_cpu_mse": 47.83686040935516,
+      "rust_gpu_mse": 47.83685962426662,
+      "rust_cpu_delta_percent": -6.948184216870601e-06,
+      "rust_gpu_delta_percent": -8.589363165167896e-06
+    },
+    {
+      "seed": 194,
+      "reference_mse": 47.87179891140461,
+      "rust_cpu_mse": 47.87179661846161,
+      "rust_gpu_mse": 47.87179707479477,
+      "rust_cpu_delta_percent": -4.789757335199596e-06,
+      "rust_gpu_delta_percent": -3.83651728164125e-06
+    },
+    {
+      "seed": 195,
+      "reference_mse": 47.761492657113074,
+      "rust_cpu_mse": 47.76148958492279,
+      "rust_gpu_mse": 47.76148847374916,
+      "rust_cpu_delta_percent": -6.432358179431219e-06,
+      "rust_gpu_delta_percent": -8.758863423441454e-06
+    },
+    {
+      "seed": 196,
+      "reference_mse": 47.880425677514076,
+      "rust_cpu_mse": 47.88042104873657,
+      "rust_gpu_mse": 47.880421441054345,
+      "rust_cpu_delta_percent": -9.667369160748507e-06,
+      "rust_gpu_delta_percent": -8.8479992998991e-06
+    },
+    {
+      "seed": 197,
+      "reference_mse": 47.87999920310974,
+      "rust_cpu_mse": 47.879997344589235,
+      "rust_gpu_mse": 47.879997166013716,
+      "rust_cpu_delta_percent": -3.881621835066795e-06,
+      "rust_gpu_delta_percent": -4.254586583041231e-06
+    },
+    {
+      "seed": 198,
+      "reference_mse": 47.93596447749138,
+      "rust_cpu_mse": 47.93595967559814,
+      "rust_gpu_mse": 47.93596121554375,
+      "rust_cpu_delta_percent": -1.0017308071930131e-05,
+      "rust_gpu_delta_percent": -6.804802343829408e-06
+    },
+    {
+      "seed": 199,
+      "reference_mse": 47.84566805768013,
+      "rust_cpu_mse": 47.84566471881867,
+      "rust_gpu_mse": 47.845665029859546,
+      "rust_cpu_delta_percent": -6.978398670032249e-06,
+      "rust_gpu_delta_percent": -6.328306623171187e-06
+    },
+    {
+      "seed": 200,
+      "reference_mse": 47.84121291770935,
+      "rust_cpu_mse": 47.84121140060425,
+      "rust_gpu_mse": 47.841211636304855,
+      "rust_cpu_delta_percent": -3.1711259063094133e-06,
+      "rust_gpu_delta_percent": -2.6784531925727606e-06
+    },
+    {
+      "seed": 201,
+      "reference_mse": 47.8690464959383,
+      "rust_cpu_mse": 47.869045108032225,
+      "rust_gpu_mse": 47.86904541842937,
+      "rust_cpu_delta_percent": -2.8993810796684727e-06,
+      "rust_gpu_delta_percent": -2.250951303128801e-06
+    },
+    {
+      "seed": 202,
+      "reference_mse": 47.86913378968239,
+      "rust_cpu_mse": 47.86913075904846,
+      "rust_gpu_mse": 47.869132167983054,
+      "rust_cpu_delta_percent": -6.331081614519007e-06,
+      "rust_gpu_delta_percent": -3.3877766369982965e-06
+    },
+    {
+      "seed": 203,
+      "reference_mse": 47.92133724944591,
+      "rust_cpu_mse": 47.921333264160154,
+      "rust_gpu_mse": 47.92133348531723,
+      "rust_cpu_delta_percent": -8.31630748709955e-06,
+      "rust_gpu_delta_percent": -7.854807271279185e-06
+    },
+    {
+      "seed": 204,
+      "reference_mse": 47.81679903488159,
+      "rust_cpu_mse": 47.81679710483551,
+      "rust_gpu_mse": 47.8167973041296,
+      "rust_cpu_delta_percent": -4.036334766421845e-06,
+      "rust_gpu_delta_percent": -3.6195479946599107e-06
+    },
+    {
+      "seed": 205,
+      "reference_mse": 47.84134620699883,
+      "rust_cpu_mse": 47.84134294910431,
+      "rust_gpu_mse": 47.84134304308891,
+      "rust_cpu_delta_percent": -6.809788555273144e-06,
+      "rust_gpu_delta_percent": -6.613337977245948e-06
+    },
+    {
+      "seed": 206,
+      "reference_mse": 47.90568107560873,
+      "rust_cpu_mse": 47.90567759437561,
+      "rust_gpu_mse": 47.90567822828293,
+      "rust_cpu_delta_percent": -7.266848200959686e-06,
+      "rust_gpu_delta_percent": -5.9436078170271855e-06
+    },
+    {
+      "seed": 207,
+      "reference_mse": 47.867337994980815,
+      "rust_cpu_mse": 47.86733662414551,
+      "rust_gpu_mse": 47.86733595354557,
+      "rust_cpu_delta_percent": -2.8638218907417468e-06,
+      "rust_gpu_delta_percent": -4.2647770537307395e-06
+    },
+    {
+      "seed": 208,
+      "reference_mse": 47.77121569619179,
+      "rust_cpu_mse": 47.77121210689545,
+      "rust_gpu_mse": 47.77121051912308,
+      "rust_cpu_delta_percent": -7.513512667589595e-06,
+      "rust_gpu_delta_percent": -1.083721364869561e-05
+    },
+    {
+      "seed": 209,
+      "reference_mse": 47.80916479849815,
+      "rust_cpu_mse": 47.809161300468446,
+      "rust_gpu_mse": 47.8091607216239,
+      "rust_cpu_delta_percent": -7.316650940669689e-06,
+      "rust_gpu_delta_percent": -8.527390660262313e-06
+    },
+    {
+      "seed": 210,
+      "reference_mse": 47.83427136452198,
+      "rust_cpu_mse": 47.83426806373596,
+      "rust_gpu_mse": 47.834266961956025,
+      "rust_cpu_delta_percent": -6.900462634629179e-06,
+      "rust_gpu_delta_percent": -9.203790152234603e-06
+    },
+    {
+      "seed": 211,
+      "reference_mse": 47.85732893756628,
+      "rust_cpu_mse": 47.8573259098053,
+      "rust_gpu_mse": 47.857325935840606,
+      "rust_cpu_delta_percent": -6.326640145104534e-06,
+      "rust_gpu_delta_percent": -6.272238217697179e-06
+    },
+    {
+      "seed": 212,
+      "reference_mse": 47.816253383684156,
+      "rust_cpu_mse": 47.81625060310364,
+      "rust_gpu_mse": 47.81624882440567,
+      "rust_cpu_delta_percent": -5.81513673880707e-06,
+      "rust_gpu_delta_percent": -9.534997336135831e-06
+    },
+    {
+      "seed": 213,
+      "reference_mse": 47.850178814566135,
+      "rust_cpu_mse": 47.850176044654845,
+      "rust_gpu_mse": 47.85017501941919,
+      "rust_cpu_delta_percent": -5.788716694876683e-06,
+      "rust_gpu_delta_percent": -7.931311940545527e-06
+    },
+    {
+      "seed": 214,
+      "reference_mse": 47.876571376109126,
+      "rust_cpu_mse": 47.87656976509094,
+      "rust_gpu_mse": 47.87656824990511,
+      "rust_cpu_delta_percent": -3.3649405928315446e-06,
+      "rust_gpu_delta_percent": -6.5297157347821155e-06
+    },
+    {
+      "seed": 215,
+      "reference_mse": 47.88686531925202,
+      "rust_cpu_mse": 47.886863019561765,
+      "rust_gpu_mse": 47.88686223537922,
+      "rust_cpu_delta_percent": -4.8023403365071715e-06,
+      "rust_gpu_delta_percent": -6.439913691203003e-06
+    },
+    {
+      "seed": 216,
+      "reference_mse": 47.845539457035066,
+      "rust_cpu_mse": 47.84553614654541,
+      "rust_gpu_mse": 47.845534935951235,
+      "rust_cpu_delta_percent": -6.919118666903756e-06,
+      "rust_gpu_delta_percent": -9.44933191693309e-06
+    },
+    {
+      "seed": 217,
+      "reference_mse": 47.87747419083119,
+      "rust_cpu_mse": 47.87747374954223,
+      "rust_gpu_mse": 47.8774712577343,
+      "rust_cpu_delta_percent": -9.217047458598415e-07,
+      "rust_gpu_delta_percent": -6.126256524296991e-06
+    },
+    {
+      "seed": 218,
+      "reference_mse": 47.83749568762779,
+      "rust_cpu_mse": 47.83749424858093,
+      "rust_gpu_mse": 47.83749254832268,
+      "rust_cpu_delta_percent": -3.0081985680219248e-06,
+      "rust_gpu_delta_percent": -6.562436161150487e-06
+    },
+    {
+      "seed": 219,
+      "reference_mse": 47.83023410196304,
+      "rust_cpu_mse": 47.830230993270874,
+      "rust_gpu_mse": 47.83023069939613,
+      "rust_cpu_delta_percent": -6.499429128226097e-06,
+      "rust_gpu_delta_percent": -7.113841227202045e-06
+    },
+    {
+      "seed": 220,
+      "reference_mse": 47.81244573972225,
+      "rust_cpu_mse": 47.812444935417176,
+      "rust_gpu_mse": 47.812443101787565,
+      "rust_cpu_delta_percent": -1.6822085946444076e-06,
+      "rust_gpu_delta_percent": -5.517255274867239e-06
+    },
+    {
+      "seed": 221,
+      "reference_mse": 47.88684427973032,
+      "rust_cpu_mse": 47.886842749786375,
+      "rust_gpu_mse": 47.88684377794266,
+      "rust_cpu_delta_percent": -3.194914943716043e-06,
+      "rust_gpu_delta_percent": -1.0478611978115282e-06
+    },
+    {
+      "seed": 222,
+      "reference_mse": 47.79503366317749,
+      "rust_cpu_mse": 47.79503009586334,
+      "rust_gpu_mse": 47.795030954504014,
+      "rust_cpu_delta_percent": -7.4637757974116425e-06,
+      "rust_gpu_delta_percent": -5.667269731279845e-06
+    },
+    {
+      "seed": 223,
+      "reference_mse": 47.84724192593098,
+      "rust_cpu_mse": 47.847237130355836,
+      "rust_gpu_mse": 47.84723940274716,
+      "rust_cpu_delta_percent": -1.0022678320620315e-05,
+      "rust_gpu_delta_percent": -5.27341540434989e-06
+    },
+    {
+      "seed": 224,
+      "reference_mse": 47.87279888274669,
+      "rust_cpu_mse": 47.872796531677245,
+      "rust_gpu_mse": 47.87279682427645,
+      "rust_cpu_delta_percent": -4.9110758126857945e-06,
+      "rust_gpu_delta_percent": -4.2998744453903726e-06
+    },
+    {
+      "seed": 225,
+      "reference_mse": 47.82961656929255,
+      "rust_cpu_mse": 47.829613243484495,
+      "rust_gpu_mse": 47.829614039695265,
+      "rust_cpu_delta_percent": -6.953449116497978e-06,
+      "rust_gpu_delta_percent": -5.2887676349477886e-06
+    },
+    {
+      "seed": 226,
+      "reference_mse": 47.870163845300674,
+      "rust_cpu_mse": 47.870159759521485,
+      "rust_gpu_mse": 47.87016046071052,
+      "rust_cpu_delta_percent": -8.535126805320203e-06,
+      "rust_gpu_delta_percent": -7.070354224314457e-06
+    },
+    {
+      "seed": 227,
+      "reference_mse": 47.85676400754452,
+      "rust_cpu_mse": 47.856761334991454,
+      "rust_gpu_mse": 47.856760238599776,
+      "rust_cpu_delta_percent": -5.584483453446865e-06,
+      "rust_gpu_delta_percent": -7.875469276719116e-06
+    },
+    {
+      "seed": 228,
+      "reference_mse": 47.86023113856316,
+      "rust_cpu_mse": 47.860227315139774,
+      "rust_gpu_mse": 47.860228542208674,
+      "rust_cpu_delta_percent": -7.988727368513082e-06,
+      "rust_gpu_delta_percent": -5.4248682546109706e-06
+    },
+    {
+      "seed": 229,
+      "reference_mse": 47.8756276414156,
+      "rust_cpu_mse": 47.87562506332397,
+      "rust_gpu_mse": 47.87562582000494,
+      "rust_cpu_delta_percent": -5.384977186384532e-06,
+      "rust_gpu_delta_percent": -3.8044632444389492e-06
+    },
+    {
+      "seed": 230,
+      "reference_mse": 47.8111023422718,
+      "rust_cpu_mse": 47.81109797515869,
+      "rust_gpu_mse": 47.81109911929369,
+      "rust_cpu_delta_percent": -9.134098355456644e-06,
+      "rust_gpu_delta_percent": -6.7410663162625895e-06
+    },
+    {
+      "seed": 231,
+      "reference_mse": 47.80412789046764,
+      "rust_cpu_mse": 47.804122632598876,
+      "rust_gpu_mse": 47.80412465562821,
+      "rust_cpu_delta_percent": -1.0998775623605184e-05,
+      "rust_gpu_delta_percent": -6.76686213729738e-06
+    },
+    {
+      "seed": 232,
+      "reference_mse": 47.853598594784735,
+      "rust_cpu_mse": 47.85359786090851,
+      "rust_gpu_mse": 47.85359648711681,
+      "rust_cpu_delta_percent": -1.5335862912913e-06,
+      "rust_gpu_delta_percent": -4.404408415759065e-06
+    },
+    {
+      "seed": 233,
+      "reference_mse": 47.8994498031497,
+      "rust_cpu_mse": 47.89944538860321,
+      "rust_gpu_mse": 47.89944662308693,
+      "rust_cpu_delta_percent": -9.21627807404235e-06,
+      "rust_gpu_delta_percent": -6.639038196976088e-06
+    },
+    {
+      "seed": 234,
+      "reference_mse": 47.88910456745624,
+      "rust_cpu_mse": 47.88910138912201,
+      "rust_gpu_mse": 47.88910016560555,
+      "rust_cpu_delta_percent": -6.63686293700394e-06,
+      "rust_gpu_delta_percent": -9.19175819902307e-06
+    },
+    {
+      "seed": 235,
+      "reference_mse": 47.8642283346653,
+      "rust_cpu_mse": 47.86422470111847,
+      "rust_gpu_mse": 47.86422401206493,
+      "rust_cpu_delta_percent": -7.591361983472211e-06,
+      "rust_gpu_delta_percent": -9.030962200284876e-06
+    },
+    {
+      "seed": 236,
+      "reference_mse": 47.814637160634994,
+      "rust_cpu_mse": 47.81463229541779,
+      "rust_gpu_mse": 47.814633092832565,
+      "rust_cpu_delta_percent": -1.0175162867831489e-05,
+      "rust_gpu_delta_percent": -8.50744180658225e-06
+    },
+    {
+      "seed": 237,
+      "reference_mse": 47.85215263652802,
+      "rust_cpu_mse": 47.852150501251224,
+      "rust_gpu_mse": 47.85214985685349,
+      "rust_cpu_delta_percent": -4.4622377015635095e-06,
+      "rust_gpu_delta_percent": -5.808880854107912e-06
+    },
+    {
+      "seed": 238,
+      "reference_mse": 47.873332138013836,
+      "rust_cpu_mse": 47.873327586746214,
+      "rust_gpu_mse": 47.87332742086649,
+      "rust_cpu_delta_percent": -9.50689542644767e-06,
+      "rust_gpu_delta_percent": -9.853392557435114e-06
+    },
+    {
+      "seed": 239,
+      "reference_mse": 47.83876908245087,
+      "rust_cpu_mse": 47.83876608200073,
+      "rust_gpu_mse": 47.83876655325889,
+      "rust_cpu_delta_percent": -6.272005304008843e-06,
+      "rust_gpu_delta_percent": -5.2869085553908235e-06
+    },
+    {
+      "seed": 240,
+      "reference_mse": 47.86876591374874,
+      "rust_cpu_mse": 47.86876210784912,
+      "rust_gpu_mse": 47.86876334292889,
+      "rust_cpu_delta_percent": -7.950695080083392e-06,
+      "rust_gpu_delta_percent": -5.37055803162545e-06
+    },
+    {
+      "seed": 241,
+      "reference_mse": 47.90426498554945,
+      "rust_cpu_mse": 47.90426178913116,
+      "rust_gpu_mse": 47.90426054060459,
+      "rust_cpu_delta_percent": -6.672512964378541e-06,
+      "rust_gpu_delta_percent": -9.278808188462051e-06
+    },
+    {
+      "seed": 242,
+      "reference_mse": 47.82672604341507,
+      "rust_cpu_mse": 47.826722480201724,
+      "rust_gpu_mse": 47.826721254324916,
+      "rust_cpu_delta_percent": -7.45025562354229e-06,
+      "rust_gpu_delta_percent": -1.0013418338949975e-05
+    },
+    {
+      "seed": 243,
+      "reference_mse": 47.83895005084276,
+      "rust_cpu_mse": 47.838945563316344,
+      "rust_gpu_mse": 47.83894638813734,
+      "rust_cpu_delta_percent": -9.380486853949321e-06,
+      "rust_gpu_delta_percent": -7.656324862992392e-06
+    },
+    {
+      "seed": 244,
+      "reference_mse": 47.877153724503515,
+      "rust_cpu_mse": 47.877150803184506,
+      "rust_gpu_mse": 47.87714888496399,
+      "rust_cpu_delta_percent": -6.101697325178179e-06,
+      "rust_gpu_delta_percent": -1.0108244019590984e-05
+    },
+    {
+      "seed": 245,
+      "reference_mse": 47.8713444993496,
+      "rust_cpu_mse": 47.87134139747619,
+      "rust_gpu_mse": 47.87134249520302,
+      "rust_cpu_delta_percent": -6.479603686937452e-06,
+      "rust_gpu_delta_percent": -4.186526614269326e-06
+    },
+    {
+      "seed": 246,
+      "reference_mse": 47.85121136226654,
+      "rust_cpu_mse": 47.851209226989745,
+      "rust_gpu_mse": 47.85121032936573,
+      "rust_cpu_delta_percent": -4.462325475795836e-06,
+      "rust_gpu_delta_percent": -2.1585677356661392e-06
+    },
+    {
+      "seed": 247,
+      "reference_mse": 47.86540859992504,
+      "rust_cpu_mse": 47.86540448646545,
+      "rust_gpu_mse": 47.865405382823944,
+      "rust_cpu_delta_percent": -8.593804401435534e-06,
+      "rust_gpu_delta_percent": -6.721139944598775e-06
+    },
+    {
+      "seed": 248,
+      "reference_mse": 47.83975147585869,
+      "rust_cpu_mse": 47.83974872398377,
+      "rust_gpu_mse": 47.83974874508381,
+      "rust_cpu_delta_percent": -5.752276799331213e-06,
+      "rust_gpu_delta_percent": -5.708171124663153e-06
+    },
+    {
+      "seed": 249,
+      "reference_mse": 47.92143561518192,
+      "rust_cpu_mse": 47.921435424423215,
+      "rust_gpu_mse": 47.921434361290935,
+      "rust_cpu_delta_percent": -3.980655027824298e-07,
+      "rust_gpu_delta_percent": -2.616555550005728e-06
+    },
+    {
+      "seed": 250,
+      "reference_mse": 47.90200369277,
+      "rust_cpu_mse": 47.901998833656315,
+      "rust_gpu_mse": 47.901999712848664,
+      "rust_cpu_delta_percent": -1.0143863127254349e-05,
+      "rust_gpu_delta_percent": -8.308465260231657e-06
+    },
+    {
+      "seed": 251,
+      "reference_mse": 47.856364212489126,
+      "rust_cpu_mse": 47.85635876216888,
+      "rust_gpu_mse": 47.85636016836166,
+      "rust_cpu_delta_percent": -1.138891416729848e-05,
+      "rust_gpu_delta_percent": -8.450553090622037e-06
+    },
+    {
+      "seed": 252,
+      "reference_mse": 47.88559069615602,
+      "rust_cpu_mse": 47.88558741378784,
+      "rust_gpu_mse": 47.88558816348314,
+      "rust_cpu_delta_percent": -6.8546051834594834e-06,
+      "rust_gpu_delta_percent": -5.289008331299527e-06
+    },
+    {
+      "seed": 253,
+      "reference_mse": 47.83370925419331,
+      "rust_cpu_mse": 47.83370838432312,
+      "rust_gpu_mse": 47.833708005332944,
+      "rust_cpu_delta_percent": -1.8185296601913592e-06,
+      "rust_gpu_delta_percent": -2.610837390726317e-06
+    },
+    {
+      "seed": 254,
+      "reference_mse": 47.84872893981934,
+      "rust_cpu_mse": 47.848725262451175,
+      "rust_gpu_mse": 47.84872699062824,
+      "rust_cpu_delta_percent": -7.68540406870244e-06,
+      "rust_gpu_delta_percent": -4.073652815073103e-06
+    },
+    {
+      "seed": 255,
+      "reference_mse": 47.8482189759016,
+      "rust_cpu_mse": 47.848216277122496,
+      "rust_gpu_mse": 47.848215044629576,
+      "rust_cpu_delta_percent": -5.640291667052821e-06,
+      "rust_gpu_delta_percent": -8.216130320537474e-06
+    },
+    {
+      "seed": 256,
+      "reference_mse": 47.8712822419405,
+      "rust_cpu_mse": 47.871278630256654,
+      "rust_gpu_mse": 47.871280670702454,
+      "rust_cpu_delta_percent": -7.544573021878165e-06,
+      "rust_gpu_delta_percent": -3.2822142448374336e-06
+    },
+    {
+      "seed": 257,
+      "reference_mse": 47.84763108482361,
+      "rust_cpu_mse": 47.84762798061371,
+      "rust_gpu_mse": 47.84762670426369,
+      "rust_cpu_delta_percent": -6.487698200885461e-06,
+      "rust_gpu_delta_percent": -9.155228419821526e-06
+    },
+    {
+      "seed": 258,
+      "reference_mse": 47.81386319260597,
+      "rust_cpu_mse": 47.81385975074768,
+      "rust_gpu_mse": 47.81386159632206,
+      "rust_cpu_delta_percent": -7.198452622869667e-06,
+      "rust_gpu_delta_percent": -3.3385378239714214e-06
+    },
+    {
+      "seed": 259,
+      "reference_mse": 47.82728887889385,
+      "rust_cpu_mse": 47.827287882995606,
+      "rust_gpu_mse": 47.82728548862934,
+      "rust_cpu_delta_percent": -2.0822803703524073e-06,
+      "rust_gpu_delta_percent": -7.088556741585705e-06
+    },
+    {
+      "seed": 260,
+      "reference_mse": 47.87991022455692,
+      "rust_cpu_mse": 47.87990562133789,
+      "rust_gpu_mse": 47.879905291152,
+      "rust_cpu_delta_percent": -9.614092866261359e-06,
+      "rust_gpu_delta_percent": -1.030370545551662e-05
+    },
+    {
+      "seed": 261,
+      "reference_mse": 47.813232761859894,
+      "rust_cpu_mse": 47.81323112373352,
+      "rust_gpu_mse": 47.81323046383858,
+      "rust_cpu_delta_percent": -3.426094152825243e-06,
+      "rust_gpu_delta_percent": -4.806245434973988e-06
+    },
+    {
+      "seed": 262,
+      "reference_mse": 47.84264829251766,
+      "rust_cpu_mse": 47.842646139717104,
+      "rust_gpu_mse": 47.842646472120286,
+      "rust_cpu_delta_percent": -4.499752070952212e-06,
+      "rust_gpu_delta_percent": -3.804967818599181e-06
+    },
+    {
+      "seed": 263,
+      "reference_mse": 47.82739347879887,
+      "rust_cpu_mse": 47.82739033927918,
+      "rust_gpu_mse": 47.82739193586111,
+      "rust_cpu_delta_percent": -6.564270937925443e-06,
+      "rust_gpu_delta_percent": -3.226054456906269e-06
+    },
+    {
+      "seed": 264,
+      "reference_mse": 47.8537171621561,
+      "rust_cpu_mse": 47.853712939071656,
+      "rust_gpu_mse": 47.85371354150772,
+      "rust_cpu_delta_percent": -8.824987263178485e-06,
+      "rust_gpu_delta_percent": -7.566075521658888e-06
+    },
+    {
+      "seed": 265,
+      "reference_mse": 47.83663022763729,
+      "rust_cpu_mse": 47.83662702064514,
+      "rust_gpu_mse": 47.836629293441774,
+      "rust_cpu_delta_percent": -6.704051136452449e-06,
+      "rust_gpu_delta_percent": -1.952887385137103e-06
+    },
+    {
+      "seed": 266,
+      "reference_mse": 47.81941207301617,
+      "rust_cpu_mse": 47.81940942878723,
+      "rust_gpu_mse": 47.81940887067318,
+      "rust_cpu_delta_percent": -5.529614066634991e-06,
+      "rust_gpu_delta_percent": -6.696742704814795e-06
+    },
+    {
+      "seed": 267,
+      "reference_mse": 47.83603689820767,
+      "rust_cpu_mse": 47.83603326416016,
+      "rust_gpu_mse": 47.83603466467857,
+      "rust_cpu_delta_percent": -7.596882489746548e-06,
+      "rust_gpu_delta_percent": -4.669134900936456e-06
+    },
+    {
+      "seed": 268,
+      "reference_mse": 47.93199146847725,
+      "rust_cpu_mse": 47.931987510681154,
+      "rust_gpu_mse": 47.93198799030781,
+      "rust_cpu_delta_percent": -8.257107575460054e-06,
+      "rust_gpu_delta_percent": -7.2564676156794405e-06
+    },
+    {
+      "seed": 269,
+      "reference_mse": 47.77926227858067,
+      "rust_cpu_mse": 47.77925996379852,
+      "rust_gpu_mse": 47.779257821440694,
+      "rust_cpu_delta_percent": -4.844742329535023e-06,
+      "rust_gpu_delta_percent": -9.328607764036434e-06
+    },
+    {
+      "seed": 270,
+      "reference_mse": 47.79620218167305,
+      "rust_cpu_mse": 47.79619915866852,
+      "rust_gpu_mse": 47.79619834535122,
+      "rust_cpu_delta_percent": -6.32477977768886e-06,
+      "rust_gpu_delta_percent": -8.026415609929671e-06
+    },
+    {
+      "seed": 271,
+      "reference_mse": 47.826379541361334,
+      "rust_cpu_mse": 47.82637454433441,
+      "rust_gpu_mse": 47.82637641746998,
+      "rust_cpu_delta_percent": -1.0448265097551257e-05,
+      "rust_gpu_delta_percent": -6.531732865688866e-06
+    },
+    {
+      "seed": 272,
+      "reference_mse": 47.860185789632794,
+      "rust_cpu_mse": 47.8601815738678,
+      "rust_gpu_mse": 47.860181180810926,
+      "rust_cpu_delta_percent": -8.808501106294386e-06,
+      "rust_gpu_delta_percent": -9.62976175467034e-06
+    },
+    {
+      "seed": 273,
+      "reference_mse": 47.90171420419216,
+      "rust_cpu_mse": 47.90171047916412,
+      "rust_gpu_mse": 47.90171128447056,
+      "rust_cpu_delta_percent": -7.776398192049783e-06,
+      "rust_gpu_delta_percent": -6.095234061920252e-06
+    },
+    {
+      "seed": 274,
+      "reference_mse": 47.85800040094853,
+      "rust_cpu_mse": 47.857997133636474,
+      "rust_gpu_mse": 47.85799832346439,
+      "rust_cpu_delta_percent": -6.827096876715899e-06,
+      "rust_gpu_delta_percent": -4.340933834612315e-06
+    },
+    {
+      "seed": 275,
+      "reference_mse": 47.86267639791966,
+      "rust_cpu_mse": 47.86267312602997,
+      "rust_gpu_mse": 47.86267421078682,
+      "rust_cpu_delta_percent": -6.835994004195101e-06,
+      "rust_gpu_delta_percent": -4.569599942882974e-06
+    },
+    {
+      "seed": 276,
+      "reference_mse": 47.84435893313885,
+      "rust_cpu_mse": 47.84435463142395,
+      "rust_gpu_mse": 47.84435579445362,
+      "rust_cpu_delta_percent": -8.991059763374665e-06,
+      "rust_gpu_delta_percent": -6.560199150573709e-06
+    },
+    {
+      "seed": 277,
+      "reference_mse": 47.89739393091202,
+      "rust_cpu_mse": 47.89739092712402,
+      "rust_gpu_mse": 47.897389262199404,
+      "rust_cpu_delta_percent": -6.27129734809273e-06,
+      "rust_gpu_delta_percent": -9.747320739439402e-06
+    },
+    {
+      "seed": 278,
+      "reference_mse": 47.77389735481739,
+      "rust_cpu_mse": 47.77389647903443,
+      "rust_gpu_mse": 47.77389499948025,
+      "rust_cpu_delta_percent": -1.8331830053952558e-06,
+      "rust_gpu_delta_percent": -4.93017583425015e-06
+    },
+    {
+      "seed": 279,
+      "reference_mse": 47.77551927287578,
+      "rust_cpu_mse": 47.77551882514953,
+      "rust_gpu_mse": 47.775518593740465,
+      "rust_cpu_delta_percent": -9.371457498907887e-07,
+      "rust_gpu_delta_percent": -1.4215132071448977e-06
+    },
+    {
+      "seed": 280,
+      "reference_mse": 47.84629411928654,
+      "rust_cpu_mse": 47.846289842033386,
+      "rust_gpu_mse": 47.8462905826807,
+      "rust_cpu_delta_percent": -8.939570417254572e-06,
+      "rust_gpu_delta_percent": -7.391598244588238e-06
+    },
+    {
+      "seed": 281,
+      "reference_mse": 47.8701210385561,
+      "rust_cpu_mse": 47.87011689567566,
+      "rust_gpu_mse": 47.870118909668925,
+      "rust_cpu_delta_percent": -8.6544181487902e-06,
+      "rust_gpu_delta_percent": -4.447214940750399e-06
+    },
+    {
+      "seed": 282,
+      "reference_mse": 47.794133680820465,
+      "rust_cpu_mse": 47.79413080863953,
+      "rust_gpu_mse": 47.794130604171755,
+      "rust_cpu_delta_percent": -6.009484254665409e-06,
+      "rust_gpu_delta_percent": -6.4372935981715784e-06
+    },
+    {
+      "seed": 283,
+      "reference_mse": 47.86783035185337,
+      "rust_cpu_mse": 47.867828298950194,
+      "rust_gpu_mse": 47.86782613890171,
+      "rust_cpu_delta_percent": -4.2886906803651925e-06,
+      "rust_gpu_delta_percent": -8.801217077358814e-06
+    },
+    {
+      "seed": 284,
+      "reference_mse": 47.907219805550575,
+      "rust_cpu_mse": 47.90721790847778,
+      "rust_gpu_mse": 47.90721664867401,
+      "rust_cpu_delta_percent": -3.959889138815953e-06,
+      "rust_gpu_delta_percent": -6.589563283920796e-06
+    },
+    {
+      "seed": 285,
+      "reference_mse": 47.80230180892944,
+      "rust_cpu_mse": 47.802299871253965,
+      "rust_gpu_mse": 47.802299343276026,
+      "rust_cpu_delta_percent": -4.053519186975052e-06,
+      "rust_gpu_delta_percent": -5.1580223647818e-06
+    },
+    {
+      "seed": 286,
+      "reference_mse": 47.838668548309805,
+      "rust_cpu_mse": 47.83866514129639,
+      "rust_gpu_mse": 47.838664154362675,
+      "rust_cpu_delta_percent": -7.121881773208827e-06,
+      "rust_gpu_delta_percent": -9.184927718397518e-06
+    },
+    {
+      "seed": 287,
+      "reference_mse": 47.88586203591824,
+      "rust_cpu_mse": 47.88586069946289,
+      "rust_gpu_mse": 47.885858716917035,
+      "rust_cpu_delta_percent": -2.790918429695921e-06,
+      "rust_gpu_delta_percent": -6.931067042525996e-06
+    },
+    {
+      "seed": 288,
+      "reference_mse": 47.8001713340044,
+      "rust_cpu_mse": 47.80016878108978,
+      "rust_gpu_mse": 47.80016786067486,
+      "rust_cpu_delta_percent": -5.340806430442768e-06,
+      "rust_gpu_delta_percent": -7.266353752033439e-06
+    },
+    {
+      "seed": 289,
+      "reference_mse": 47.93557946016789,
+      "rust_cpu_mse": 47.935575557899476,
+      "rust_gpu_mse": 47.93557592105866,
+      "rust_cpu_delta_percent": -8.140651375221353e-06,
+      "rust_gpu_delta_percent": -7.383052980092231e-06
+    },
+    {
+      "seed": 290,
+      "reference_mse": 47.82999380340576,
+      "rust_cpu_mse": 47.82998762264252,
+      "rust_gpu_mse": 47.829991054439546,
+      "rust_cpu_delta_percent": -1.2922358449962701e-05,
+      "rust_gpu_delta_percent": -5.747368958530785e-06
+    },
+    {
+      "seed": 291,
+      "reference_mse": 47.84131715848446,
+      "rust_cpu_mse": 47.84131453094482,
+      "rust_gpu_mse": 47.84131497402191,
+      "rust_cpu_delta_percent": -5.4921975189969885e-06,
+      "rust_gpu_delta_percent": -4.566058531274564e-06
+    },
+    {
+      "seed": 292,
+      "reference_mse": 47.83264275391102,
+      "rust_cpu_mse": 47.832641584205625,
+      "rust_gpu_mse": 47.832640207874775,
+      "rust_cpu_delta_percent": -2.4454124281092504e-06,
+      "rust_gpu_delta_percent": -5.3228007002026345e-06
+    },
+    {
+      "seed": 293,
+      "reference_mse": 47.88019215283394,
+      "rust_cpu_mse": 47.88019102153778,
+      "rust_gpu_mse": 47.88018962845803,
+      "rust_cpu_delta_percent": -2.3627644507584478e-06,
+      "rust_gpu_delta_percent": -5.27227607127756e-06
+    },
+    {
+      "seed": 294,
+      "reference_mse": 47.915909388446806,
+      "rust_cpu_mse": 47.91590671653748,
+      "rust_gpu_mse": 47.91590556527376,
+      "rust_cpu_delta_percent": -5.576246731031631e-06,
+      "rust_gpu_delta_percent": -7.978922023088586e-06
+    },
+    {
+      "seed": 295,
+      "reference_mse": 47.88997100639343,
+      "rust_cpu_mse": 47.889966699409484,
+      "rust_gpu_mse": 47.889966887331006,
+      "rust_cpu_delta_percent": -8.993498756826313e-06,
+      "rust_gpu_delta_percent": -8.601096090909977e-06
+    },
+    {
+      "seed": 296,
+      "reference_mse": 47.88322596642971,
+      "rust_cpu_mse": 47.88322231788635,
+      "rust_gpu_mse": 47.883222103595735,
+      "rust_cpu_delta_percent": -7.619669073477553e-06,
+      "rust_gpu_delta_percent": -8.067196599625959e-06
+    },
+    {
+      "seed": 297,
+      "reference_mse": 47.78622003536224,
+      "rust_cpu_mse": 47.78621870346069,
+      "rust_gpu_mse": 47.78621636881828,
+      "rust_cpu_delta_percent": -2.7872084196189917e-06,
+      "rust_gpu_delta_percent": -7.67280600166842e-06
+    },
+    {
+      "seed": 298,
+      "reference_mse": 47.91997122066021,
+      "rust_cpu_mse": 47.91996891975403,
+      "rust_gpu_mse": 47.91996845529079,
+      "rust_cpu_delta_percent": -4.801560027356544e-06,
+      "rust_gpu_delta_percent": -5.770807753879836e-06
+    },
+    {
+      "seed": 299,
+      "reference_mse": 47.83303527235985,
+      "rust_cpu_mse": 47.83303240890503,
+      "rust_gpu_mse": 47.83303233890533,
+      "rust_cpu_delta_percent": -5.986354012499362e-06,
+      "rust_gpu_delta_percent": -6.1326957401242055e-06
+    },
+    {
+      "seed": 300,
+      "reference_mse": 47.8586690779686,
+      "rust_cpu_mse": 47.85866531162262,
+      "rust_gpu_mse": 47.85866608202458,
+      "rust_cpu_delta_percent": -7.869725693332441e-06,
+      "rust_gpu_delta_percent": -6.2599818995145995e-06
+    },
+    {
+      "seed": 301,
+      "reference_mse": 47.82483573412895,
+      "rust_cpu_mse": 47.824831223678586,
+      "rust_gpu_mse": 47.8248314265728,
+      "rust_cpu_delta_percent": -9.43118841911783e-06,
+      "rust_gpu_delta_percent": -9.006943957334812e-06
+    },
+    {
+      "seed": 302,
+      "reference_mse": 47.8978028785944,
+      "rust_cpu_mse": 47.8978003868103,
+      "rust_gpu_mse": 47.89780145907402,
+      "rust_cpu_delta_percent": -5.202293096306931e-06,
+      "rust_gpu_delta_percent": -2.963644041287239e-06
+    },
+    {
+      "seed": 303,
+      "reference_mse": 47.885384197330474,
+      "rust_cpu_mse": 47.88538007545471,
+      "rust_gpu_mse": 47.88538244482279,
+      "rust_cpu_delta_percent": -8.607795110027183e-06,
+      "rust_gpu_delta_percent": -3.6597966435181206e-06
+    },
+    {
+      "seed": 304,
+      "reference_mse": 47.853614929866794,
+      "rust_cpu_mse": 47.853611444664004,
+      "rust_gpu_mse": 47.85361163959503,
+      "rust_cpu_delta_percent": -7.283050185158402e-06,
+      "rust_gpu_delta_percent": -6.87570159696449e-06
+    },
+    {
+      "seed": 305,
+      "reference_mse": 47.85122363820076,
+      "rust_cpu_mse": 47.85121850223541,
+      "rust_gpu_mse": 47.8512224350214,
+      "rust_cpu_delta_percent": -1.0733195421330777e-05,
+      "rust_gpu_delta_percent": -2.5144171189595e-06
+    },
+    {
+      "seed": 306,
+      "reference_mse": 47.7957315397501,
+      "rust_cpu_mse": 47.79572723484039,
+      "rust_gpu_mse": 47.79572851343155,
+      "rust_cpu_delta_percent": -9.00689155480805e-06,
+      "rust_gpu_delta_percent": -6.331775781465154e-06
+    },
+    {
+      "seed": 307,
+      "reference_mse": 47.83994538639784,
+      "rust_cpu_mse": 47.839943904304505,
+      "rust_gpu_mse": 47.839944905126096,
+      "rust_cpu_delta_percent": -3.098024714542902e-06,
+      "rust_gpu_delta_percent": -1.006003946812939e-06
+    },
+    {
+      "seed": 308,
+      "reference_mse": 47.86836408503056,
+      "rust_cpu_mse": 47.86836270771027,
+      "rust_gpu_mse": 47.868363264966014,
+      "rust_cpu_delta_percent": -2.8773080362753944e-06,
+      "rust_gpu_delta_percent": -1.7131660090541345e-06
+    },
+    {
+      "seed": 309,
+      "reference_mse": 47.81492450475693,
+      "rust_cpu_mse": 47.814918953323364,
+      "rust_gpu_mse": 47.814921440124515,
+      "rust_cpu_delta_percent": -1.1610252703686541e-05,
+      "rust_gpu_delta_percent": -6.409363706438853e-06
+    },
+    {
+      "seed": 310,
+      "reference_mse": 47.84116173007488,
+      "rust_cpu_mse": 47.841160218048095,
+      "rust_gpu_mse": 47.841160997080806,
+      "rust_cpu_delta_percent": -3.1605143613333553e-06,
+      "rust_gpu_delta_percent": -1.532141047366764e-06
+    },
+    {
+      "seed": 311,
+      "reference_mse": 47.86985106229782,
+      "rust_cpu_mse": 47.86984813289642,
+      "rust_gpu_mse": 47.86984776175022,
+      "rust_cpu_delta_percent": -6.119512241387071e-06,
+      "rust_gpu_delta_percent": -6.894835735682392e-06
+    },
+    {
+      "seed": 312,
+      "reference_mse": 47.871942510712145,
+      "rust_cpu_mse": 47.8719399810791,
+      "rust_gpu_mse": 47.871939413774015,
+      "rust_cpu_delta_percent": -5.284166282315539e-06,
+      "rust_gpu_delta_percent": -6.469213420512432e-06
+    },
+    {
+      "seed": 313,
+      "reference_mse": 47.85141926383972,
+      "rust_cpu_mse": 47.85141494235992,
+      "rust_gpu_mse": 47.851412449145315,
+      "rust_cpu_delta_percent": -9.031037884188464e-06,
+      "rust_gpu_delta_percent": -1.4241363188727263e-05
+    },
+    {
+      "seed": 314,
+      "reference_mse": 47.86458008874655,
+      "rust_cpu_mse": 47.86457563495636,
+      "rust_gpu_mse": 47.86457619409561,
+      "rust_cpu_delta_percent": -9.304981218871688e-06,
+      "rust_gpu_delta_percent": -8.136812090775436e-06
+    },
+    {
+      "seed": 315,
+      "reference_mse": 47.83472670352459,
+      "rust_cpu_mse": 47.83472402114868,
+      "rust_gpu_mse": 47.83472471215725,
+      "rust_cpu_delta_percent": -5.607591158085512e-06,
+      "rust_gpu_delta_percent": -4.163016031899502e-06
+    },
+    {
+      "seed": 316,
+      "reference_mse": 47.86200729634762,
+      "rust_cpu_mse": 47.8620048828125,
+      "rust_gpu_mse": 47.86200574467182,
+      "rust_cpu_delta_percent": -5.04269515033684e-06,
+      "rust_gpu_delta_percent": -3.2419781081927113e-06
+    },
+    {
+      "seed": 317,
+      "reference_mse": 47.829832668447494,
+      "rust_cpu_mse": 47.829831903648376,
+      "rust_gpu_mse": 47.82983107272386,
+      "rust_cpu_delta_percent": -1.5990001989152347e-06,
+      "rust_gpu_delta_percent": -3.3362517526391855e-06
+    },
+    {
+      "seed": 318,
+      "reference_mse": 47.78409080101252,
+      "rust_cpu_mse": 47.784086429595945,
+      "rust_gpu_mse": 47.78408630604744,
+      "rust_cpu_delta_percent": -9.148267754444106e-06,
+      "rust_gpu_delta_percent": -9.406823486823868e-06
+    },
+    {
+      "seed": 319,
+      "reference_mse": 47.83086020829678,
+      "rust_cpu_mse": 47.83085757656097,
+      "rust_gpu_mse": 47.83085706059933,
+      "rust_cpu_delta_percent": -5.502171174232018e-06,
+      "rust_gpu_delta_percent": -6.580892408791783e-06
+    },
+    {
+      "seed": 320,
+      "reference_mse": 47.769894663500786,
+      "rust_cpu_mse": 47.76989168739319,
+      "rust_gpu_mse": 47.76989169714451,
+      "rust_cpu_delta_percent": -6.230090343617434e-06,
+      "rust_gpu_delta_percent": -6.2096772390773936e-06
+    },
+    {
+      "seed": 321,
+      "reference_mse": 47.8101101742506,
+      "rust_cpu_mse": 47.8101081445694,
+      "rust_gpu_mse": 47.81010751335621,
+      "rust_cpu_delta_percent": -4.245297069438436e-06,
+      "rust_gpu_delta_percent": -5.565547511743318e-06
+    },
+    {
+      "seed": 322,
+      "reference_mse": 47.79931940793991,
+      "rust_cpu_mse": 47.79931833667755,
+      "rust_gpu_mse": 47.799316340613366,
+      "rust_cpu_delta_percent": -2.2411665523414115e-06,
+      "rust_gpu_delta_percent": -6.417092512922551e-06
+    },
+    {
+      "seed": 323,
+      "reference_mse": 47.85982442333698,
+      "rust_cpu_mse": 47.8598205821991,
+      "rust_gpu_mse": 47.85982286543846,
+      "rust_cpu_delta_percent": -8.025808551082037e-06,
+      "rust_gpu_delta_percent": -3.2551279449677395e-06
+    },
+    {
+      "seed": 324,
+      "reference_mse": 47.82346099467278,
+      "rust_cpu_mse": 47.82345788154602,
+      "rust_gpu_mse": 47.82345630917549,
+      "rust_cpu_delta_percent": -6.509622463291009e-06,
+      "rust_gpu_delta_percent": -9.797486821838675e-06
+    },
+    {
+      "seed": 325,
+      "reference_mse": 47.92085304473638,
+      "rust_cpu_mse": 47.92084765396118,
+      "rust_gpu_mse": 47.92084839298725,
+      "rust_cpu_delta_percent": -1.1249330633678056e-05,
+      "rust_gpu_delta_percent": -9.707150094850903e-06
+    },
+    {
+      "seed": 326,
+      "reference_mse": 47.80113157644272,
+      "rust_cpu_mse": 47.80112856864929,
+      "rust_gpu_mse": 47.80112750656605,
+      "rust_cpu_delta_percent": -6.292305920752028e-06,
+      "rust_gpu_delta_percent": -8.514184790531232e-06
+    },
+    {
+      "seed": 327,
+      "reference_mse": 47.78485403978824,
+      "rust_cpu_mse": 47.784848868179324,
+      "rust_gpu_mse": 47.78484969027043,
+      "rust_cpu_delta_percent": -1.0822694807011146e-05,
+      "rust_gpu_delta_percent": -9.102293818674667e-06
+    },
+    {
+      "seed": 328,
+      "reference_mse": 47.73660758414268,
+      "rust_cpu_mse": 47.73660436820984,
+      "rust_gpu_mse": 47.73660420629978,
+      "rust_cpu_delta_percent": -6.736827362630038e-06,
+      "rust_gpu_delta_percent": -7.076001151684608e-06
+    },
+    {
+      "seed": 329,
+      "reference_mse": 47.836655320000645,
+      "rust_cpu_mse": 47.836649862670896,
+      "rust_gpu_mse": 47.836651979756354,
+      "rust_cpu_delta_percent": -1.1408259448231206e-05,
+      "rust_gpu_delta_percent": -6.982604172645068e-06
+    },
+    {
+      "seed": 330,
+      "reference_mse": 47.86534871118069,
+      "rust_cpu_mse": 47.86534562263489,
+      "rust_gpu_mse": 47.865345096230506,
+      "rust_cpu_delta_percent": -6.4525713883156754e-06,
+      "rust_gpu_delta_percent": -7.552332281779428e-06
+    },
+    {
+      "seed": 331,
+      "reference_mse": 47.83457352420092,
+      "rust_cpu_mse": 47.834570763587955,
+      "rust_gpu_mse": 47.834569598031045,
+      "rust_cpu_delta_percent": -5.771166666779237e-06,
+      "rust_gpu_delta_percent": -8.207807833393588e-06
+    },
+    {
+      "seed": 332,
+      "reference_mse": 47.850754283452034,
+      "rust_cpu_mse": 47.85075040550232,
+      "rust_gpu_mse": 47.85075040656328,
+      "rust_cpu_delta_percent": -8.104260373897887e-06,
+      "rust_gpu_delta_percent": -8.102043136393178e-06
+    },
+    {
+      "seed": 333,
+      "reference_mse": 47.894981294512746,
+      "rust_cpu_mse": 47.89498082637787,
+      "rust_gpu_mse": 47.894979659175874,
+      "rust_cpu_delta_percent": -9.774194786871249e-07,
+      "rust_gpu_delta_percent": -3.414422200531675e-06
+    },
+    {
+      "seed": 334,
+      "reference_mse": 47.87186897330284,
+      "rust_cpu_mse": 47.87186508750916,
+      "rust_gpu_mse": 47.87186647386551,
+      "rust_cpu_delta_percent": -8.117071181867885e-06,
+      "rust_gpu_delta_percent": -5.2210982870448674e-06
+    },
+    {
+      "seed": 335,
+      "reference_mse": 47.86415980949402,
+      "rust_cpu_mse": 47.864155821228024,
+      "rust_gpu_mse": 47.8641559961319,
+      "rust_cpu_delta_percent": -8.332468404148585e-06,
+      "rust_gpu_delta_percent": -7.967051207646847e-06
+    },
+    {
+      "seed": 336,
+      "reference_mse": 47.88235128222704,
+      "rust_cpu_mse": 47.882347702407834,
+      "rust_gpu_mse": 47.88234678720236,
+      "rust_cpu_delta_percent": -7.476281160823106e-06,
+      "rust_gpu_delta_percent": -9.38764401769987e-06
+    },
+    {
+      "seed": 337,
+      "reference_mse": 47.8538932259798,
+      "rust_cpu_mse": 47.853892009353636,
+      "rust_gpu_mse": 47.85389090328216,
+      "rust_cpu_delta_percent": -2.5423765648291408e-06,
+      "rust_gpu_delta_percent": -4.853727630926841e-06
+    },
+    {
+      "seed": 338,
+      "reference_mse": 47.88581569223404,
+      "rust_cpu_mse": 47.88581032466888,
+      "rust_gpu_mse": 47.88581150348187,
+      "rust_cpu_delta_percent": -1.120909204344045e-05,
+      "rust_gpu_delta_percent": -8.74737562384098e-06
+    },
+    {
+      "seed": 339,
+      "reference_mse": 47.83191323494911,
+      "rust_cpu_mse": 47.83191175327301,
+      "rust_gpu_mse": 47.83191033489704,
+      "rust_cpu_delta_percent": -3.097672662821793e-06,
+      "rust_gpu_delta_percent": -6.0630066411881955e-06
+    },
+    {
+      "seed": 340,
+      "reference_mse": 47.82940546556711,
+      "rust_cpu_mse": 47.829405268478396,
+      "rust_gpu_mse": 47.82940328364372,
+      "rust_cpu_delta_percent": -4.1206599243892583e-07,
+      "rust_gpu_delta_percent": -4.561886923770686e-06
+    },
+    {
+      "seed": 341,
+      "reference_mse": 47.853147397708895,
+      "rust_cpu_mse": 47.85314526882171,
+      "rust_gpu_mse": 47.85314611186981,
+      "rust_cpu_delta_percent": -4.4487923900327075e-06,
+      "rust_gpu_delta_percent": -2.6870522695787713e-06
+    },
+    {
+      "seed": 342,
+      "reference_mse": 47.857268549084665,
+      "rust_cpu_mse": 47.85726263771057,
+      "rust_gpu_mse": 47.857263608431815,
+      "rust_cpu_delta_percent": -1.2352092537692982e-05,
+      "rust_gpu_delta_percent": -1.0323725108118964e-05
+    },
+    {
+      "seed": 343,
+      "reference_mse": 47.841224572968486,
+      "rust_cpu_mse": 47.84122442188263,
+      "rust_gpu_mse": 47.8412213186264,
+      "rust_cpu_delta_percent": -3.158068362374422e-07,
+      "rust_gpu_delta_percent": -6.8023804034034185e-06
+    },
+    {
+      "seed": 344,
+      "reference_mse": 47.81404896044731,
+      "rust_cpu_mse": 47.81404539604187,
+      "rust_gpu_mse": 47.81404567425251,
+      "rust_cpu_delta_percent": -7.454724115785183e-06,
+      "rust_gpu_delta_percent": -6.872864499740672e-06
+    },
+    {
+      "seed": 345,
+      "reference_mse": 47.86308723978996,
+      "rust_cpu_mse": 47.8630848739624,
+      "rust_gpu_mse": 47.8630842877388,
+      "rust_cpu_delta_percent": -4.942906317584317e-06,
+      "rust_gpu_delta_percent": -6.167699018178041e-06
+    },
+    {
+      "seed": 346,
+      "reference_mse": 47.88340977725983,
+      "rust_cpu_mse": 47.883406560516356,
+      "rust_gpu_mse": 47.88340443202257,
+      "rust_cpu_delta_percent": -6.717866352090596e-06,
+      "rust_gpu_delta_percent": -1.1163025526172987e-05
+    },
+    {
+      "seed": 347,
+      "reference_mse": 47.844582755684854,
+      "rust_cpu_mse": 47.84458170928955,
+      "rust_gpu_mse": 47.844580711090565,
+      "rust_cpu_delta_percent": -2.1870716460092865e-06,
+      "rust_gpu_delta_percent": -4.27340812736432e-06
+    },
+    {
+      "seed": 348,
+      "reference_mse": 47.823682840692996,
+      "rust_cpu_mse": 47.82367909984588,
+      "rust_gpu_mse": 47.82368021954298,
+      "rust_cpu_delta_percent": -7.822164438398005e-06,
+      "rust_gpu_delta_percent": -5.4808619087687305e-06
+    },
+    {
+      "seed": 349,
+      "reference_mse": 47.81789353859425,
+      "rust_cpu_mse": 47.81789248943329,
+      "rust_gpu_mse": 47.81788974273205,
+      "rust_cpu_delta_percent": -2.194076065276107e-06,
+      "rust_gpu_delta_percent": -7.93816271604797e-06
+    },
+    {
+      "seed": 350,
+      "reference_mse": 47.819232717466356,
+      "rust_cpu_mse": 47.81922953872681,
+      "rust_gpu_mse": 47.81922871279716,
+      "rust_cpu_delta_percent": -6.6474080906431254e-06,
+      "rust_gpu_delta_percent": -8.374599436145047e-06
+    },
+    {
+      "seed": 351,
+      "reference_mse": 47.835404909038544,
+      "rust_cpu_mse": 47.83540206298828,
+      "rust_gpu_mse": 47.83540165424347,
+      "rust_cpu_delta_percent": -5.949673198557548e-06,
+      "rust_gpu_delta_percent": -6.804154961681519e-06
+    },
+    {
+      "seed": 352,
+      "reference_mse": 47.86471668953896,
+      "rust_cpu_mse": 47.864712664031984,
+      "rust_gpu_mse": 47.86471458191872,
+      "rust_cpu_delta_percent": -8.410176122186641e-06,
+      "rust_gpu_delta_percent": -4.403285736032103e-06
+    },
+    {
+      "seed": 353,
+      "reference_mse": 47.85392480738163,
+      "rust_cpu_mse": 47.85392229576111,
+      "rust_gpu_mse": 47.853922798013684,
+      "rust_cpu_delta_percent": -5.248515211331295e-06,
+      "rust_gpu_delta_percent": -4.198961645052179e-06
+    },
+    {
+      "seed": 354,
+      "reference_mse": 47.83338125755787,
+      "rust_cpu_mse": 47.83337840690613,
+      "rust_gpu_mse": 47.83337715935707,
+      "rust_cpu_delta_percent": -5.9595447021720815e-06,
+      "rust_gpu_delta_percent": -8.56765859369446e-06
+    },
+    {
+      "seed": 355,
+      "reference_mse": 47.87444290218353,
+      "rust_cpu_mse": 47.87444008255005,
+      "rust_gpu_mse": 47.87443999867439,
+      "rust_cpu_delta_percent": -5.889642384904192e-06,
+      "rust_gpu_delta_percent": -6.064841628905526e-06
+    },
+    {
+      "seed": 356,
+      "reference_mse": 47.79711715829372,
+      "rust_cpu_mse": 47.797114241218566,
+      "rust_gpu_mse": 47.79711266653538,
+      "rust_cpu_delta_percent": -6.103035765647746e-06,
+      "rust_gpu_delta_percent": -9.397550759793205e-06
+    },
+    {
+      "seed": 357,
+      "reference_mse": 47.86082177078724,
+      "rust_cpu_mse": 47.86081896247864,
+      "rust_gpu_mse": 47.86081927554607,
+      "rust_cpu_delta_percent": -5.8676564607118564e-06,
+      "rust_gpu_delta_percent": -5.213535991810403e-06
+    },
+    {
+      "seed": 358,
+      "reference_mse": 47.84388891208172,
+      "rust_cpu_mse": 47.84388756313324,
+      "rust_gpu_mse": 47.843885242581365,
+      "rust_cpu_delta_percent": -2.8194791612534686e-06,
+      "rust_gpu_delta_percent": -7.669736790116843e-06
+    },
+    {
+      "seed": 359,
+      "reference_mse": 47.80904563484192,
+      "rust_cpu_mse": 47.8090417175293,
+      "rust_gpu_mse": 47.809042817640304,
+      "rust_cpu_delta_percent": -8.193664136069145e-06,
+      "rust_gpu_delta_percent": -5.892612120472762e-06
+    },
+    {
+      "seed": 360,
+      "reference_mse": 47.82298586033583,
+      "rust_cpu_mse": 47.822982357597354,
+      "rust_gpu_mse": 47.822983630776406,
+      "rust_cpu_delta_percent": -7.324382633733251e-06,
+      "rust_gpu_delta_percent": -4.662108354924754e-06
+    },
+    {
+      "seed": 361,
+      "reference_mse": 47.79471984752416,
+      "rust_cpu_mse": 47.794716567230225,
+      "rust_gpu_mse": 47.794717255306246,
+      "rust_cpu_delta_percent": -6.863297763448628e-06,
+      "rust_gpu_delta_percent": -5.42364915201432e-06
+    },
+    {
+      "seed": 362,
+      "reference_mse": 47.844963985800746,
+      "rust_cpu_mse": 47.844960275650024,
+      "rust_gpu_mse": 47.84496056417227,
+      "rust_cpu_delta_percent": -7.754527153736035e-06,
+      "rust_gpu_delta_percent": -7.151491387968889e-06
+    },
+    {
+      "seed": 363,
+      "reference_mse": 47.807472598290445,
+      "rust_cpu_mse": 47.80746937065125,
+      "rust_gpu_mse": 47.80747070355415,
+      "rust_cpu_delta_percent": -6.751327819021213e-06,
+      "rust_gpu_delta_percent": -3.963263883743906e-06
+    },
+    {
+      "seed": 364,
+      "reference_mse": 47.87152831685543,
+      "rust_cpu_mse": 47.871525470733644,
+      "rust_gpu_mse": 47.87152624816895,
+      "rust_cpu_delta_percent": -5.9453330369940716e-06,
+      "rust_gpu_delta_percent": -4.321329516443484e-06
+    },
+    {
+      "seed": 365,
+      "reference_mse": 47.85786546916962,
+      "rust_cpu_mse": 47.85786264877319,
+      "rust_gpu_mse": 47.85786237766743,
+      "rust_cpu_delta_percent": -5.893276677770842e-06,
+      "rust_gpu_delta_percent": -6.459757773136232e-06
+    },
+    {
+      "seed": 366,
+      "reference_mse": 47.82724416828155,
+      "rust_cpu_mse": 47.8272416267395,
+      "rust_gpu_mse": 47.827241395497325,
+      "rust_cpu_delta_percent": -5.314004802858818e-06,
+      "rust_gpu_delta_percent": -5.7974994693843485e-06
+    },
+    {
+      "seed": 367,
+      "reference_mse": 47.851577461075784,
+      "rust_cpu_mse": 47.85157510223389,
+      "rust_gpu_mse": 47.85157712166309,
+      "rust_cpu_delta_percent": -4.929496622008145e-06,
+      "rust_gpu_delta_percent": -7.093030385263432e-07
+    },
+    {
+      "seed": 368,
+      "reference_mse": 47.81004238057137,
+      "rust_cpu_mse": 47.81004259796143,
+      "rust_gpu_mse": 47.81003933944702,
+      "rust_cpu_delta_percent": 4.5469539244891166e-07,
+      "rust_gpu_delta_percent": -6.360848459063817e-06
+    },
+    {
+      "seed": 369,
+      "reference_mse": 47.81240868420601,
+      "rust_cpu_mse": 47.81240622196197,
+      "rust_gpu_mse": 47.81240720078945,
+      "rust_cpu_delta_percent": -5.149801296511214e-06,
+      "rust_gpu_delta_percent": -3.1025765068193323e-06
+    },
+    {
+      "seed": 370,
+      "reference_mse": 47.82200715290308,
+      "rust_cpu_mse": 47.82200308113098,
+      "rust_gpu_mse": 47.82200475701094,
+      "rust_cpu_delta_percent": -8.514431626416297e-06,
+      "rust_gpu_delta_percent": -5.010020043272334e-06
+    },
+    {
+      "seed": 371,
+      "reference_mse": 47.798351930117605,
+      "rust_cpu_mse": 47.7983498796463,
+      "rust_gpu_mse": 47.798349077153205,
+      "rust_cpu_delta_percent": -4.289836819104664e-06,
+      "rust_gpu_delta_percent": -5.968750560469971e-06
+    },
+    {
+      "seed": 372,
+      "reference_mse": 47.817262833094595,
+      "rust_cpu_mse": 47.817259019088745,
+      "rust_gpu_mse": 47.81725734508038,
+      "rust_cpu_delta_percent": -7.976211147120438e-06,
+      "rust_gpu_delta_percent": -1.1477056383046857e-05
+    },
+    {
+      "seed": 373,
+      "reference_mse": 47.84206411244869,
+      "rust_cpu_mse": 47.84206151008606,
+      "rust_gpu_mse": 47.84206119637489,
+      "rust_cpu_delta_percent": -5.439486516767289e-06,
+      "rust_gpu_delta_percent": -6.095208993084356e-06
+    },
+    {
+      "seed": 374,
+      "reference_mse": 47.82325293381214,
+      "rust_cpu_mse": 47.823250468826295,
+      "rust_gpu_mse": 47.82324826254845,
+      "rust_cpu_delta_percent": -5.154366744530847e-06,
+      "rust_gpu_delta_percent": -9.767766540047518e-06
+    },
+    {
+      "seed": 375,
+      "reference_mse": 47.801624792051314,
+      "rust_cpu_mse": 47.80162297286987,
+      "rust_gpu_mse": 47.801621042871474,
+      "rust_cpu_delta_percent": -3.805689552383029e-06,
+      "rust_gpu_delta_percent": -7.843205862556601e-06
+    },
+    {
+      "seed": 376,
+      "reference_mse": 47.842140899539,
+      "rust_cpu_mse": 47.84213925132752,
+      "rust_gpu_mse": 47.8421392627716,
+      "rust_cpu_delta_percent": -3.445103935462157e-06,
+      "rust_gpu_delta_percent": -3.4211834254449514e-06
+    },
+    {
+      "seed": 377,
+      "reference_mse": 47.78757727128267,
+      "rust_cpu_mse": 47.78757612228394,
+      "rust_gpu_mse": 47.78757351157665,
+      "rust_cpu_delta_percent": -2.4043879220947417e-06,
+      "rust_gpu_delta_percent": -7.867538454053857e-06
+    },
+    {
+      "seed": 378,
+      "reference_mse": 47.878819143700596,
+      "rust_cpu_mse": 47.87881588096619,
+      "rust_gpu_mse": 47.87881646158695,
+      "rust_cpu_delta_percent": -6.814567421464801e-06,
+      "rust_gpu_delta_percent": -5.60187927156619e-06
+    },
+    {
+      "seed": 379,
+      "reference_mse": 47.87294935584068,
+      "rust_cpu_mse": 47.872947457695005,
+      "rust_gpu_mse": 47.87294602155686,
+      "rust_cpu_delta_percent": -3.964964978564467e-06,
+      "rust_gpu_delta_percent": -6.9648598444160825e-06
+    },
+    {
+      "seed": 380,
+      "reference_mse": 47.89000489964485,
+      "rust_cpu_mse": 47.89000294532776,
+      "rust_gpu_mse": 47.89000382009745,
+      "rust_cpu_delta_percent": -4.080845461551519e-06,
+      "rust_gpu_delta_percent": -2.2542227862132336e-06
+    },
+    {
+      "seed": 381,
+      "reference_mse": 47.82228288352489,
+      "rust_cpu_mse": 47.822281030654906,
+      "rust_gpu_mse": 47.822280841159824,
+      "rust_cpu_delta_percent": -3.874490872579628e-06,
+      "rust_gpu_delta_percent": -4.270739384359956e-06
+    },
+    {
+      "seed": 382,
+      "reference_mse": 47.83057528495789,
+      "rust_cpu_mse": 47.83057529144287,
+      "rust_gpu_mse": 47.83057522219419,
+      "rust_cpu_delta_percent": 1.3558243416866844e-08,
+      "rust_gpu_delta_percent": -1.3122086750527728e-07
+    },
+    {
+      "seed": 383,
+      "reference_mse": 47.87805606644154,
+      "rust_cpu_mse": 47.878053194236756,
+      "rust_gpu_mse": 47.87805165877342,
+      "rust_cpu_delta_percent": -5.999000418643874e-06,
+      "rust_gpu_delta_percent": -9.20602981624441e-06
+    },
+    {
+      "seed": 384,
+      "reference_mse": 47.84560572452545,
+      "rust_cpu_mse": 47.84560209770203,
+      "rust_gpu_mse": 47.8456008633852,
+      "rust_cpu_delta_percent": -7.580264405060433e-06,
+      "rust_gpu_delta_percent": -1.0160055818886349e-05
+    },
+    {
+      "seed": 385,
+      "reference_mse": 47.83796634645462,
+      "rust_cpu_mse": 47.83796318473816,
+      "rust_gpu_mse": 47.83796305782795,
+      "rust_cpu_delta_percent": -6.6092200490253106e-06,
+      "rust_gpu_delta_percent": -6.874511859766841e-06
+    },
+    {
+      "seed": 386,
+      "reference_mse": 47.864226217103,
+      "rust_cpu_mse": 47.86422422332764,
+      "rust_gpu_mse": 47.86422398149967,
+      "rust_cpu_delta_percent": -4.165481237716762e-06,
+      "rust_gpu_delta_percent": -4.6707186340810836e-06
+    },
+    {
+      "seed": 387,
+      "reference_mse": 47.791538761711124,
+      "rust_cpu_mse": 47.791535035324095,
+      "rust_gpu_mse": 47.791534416151045,
+      "rust_cpu_delta_percent": -7.797168966039436e-06,
+      "rust_gpu_delta_percent": -9.092739405858197e-06
+    },
+    {
+      "seed": 388,
+      "reference_mse": 47.948763903188706,
+      "rust_cpu_mse": 47.948761324501035,
+      "rust_gpu_mse": 47.94876103286743,
+      "rust_cpu_delta_percent": -5.378006562306581e-06,
+      "rust_gpu_delta_percent": -5.986225803944478e-06
+    },
+    {
+      "seed": 389,
+      "reference_mse": 47.88589833439588,
+      "rust_cpu_mse": 47.8858952955246,
+      "rust_gpu_mse": 47.8858944278121,
+      "rust_cpu_delta_percent": -6.346067193963023e-06,
+      "rust_gpu_delta_percent": -8.15810901055869e-06
+    },
+    {
+      "seed": 390,
+      "reference_mse": 47.8984378733635,
+      "rust_cpu_mse": 47.898431162261964,
+      "rust_gpu_mse": 47.89843297297955,
+      "rust_cpu_delta_percent": -1.4011107318800953e-05,
+      "rust_gpu_delta_percent": -1.0230780311815124e-05
+    },
+    {
+      "seed": 391,
+      "reference_mse": 47.81366471260786,
+      "rust_cpu_mse": 47.813661037826535,
+      "rust_gpu_mse": 47.8136621116519,
+      "rust_cpu_delta_percent": -7.68562993247457e-06,
+      "rust_gpu_delta_percent": -5.439775374593836e-06
+    },
+    {
+      "seed": 392,
+      "reference_mse": 47.87535255937576,
+      "rust_cpu_mse": 47.875349659538266,
+      "rust_gpu_mse": 47.87535018939972,
+      "rust_cpu_delta_percent": -6.057057211350525e-06,
+      "rust_gpu_delta_percent": -4.950305154682866e-06
+    },
+    {
+      "seed": 393,
+      "reference_mse": 47.866220793771745,
+      "rust_cpu_mse": 47.866220162582394,
+      "rust_gpu_mse": 47.86621965084076,
+      "rust_cpu_delta_percent": -1.31865298680367e-06,
+      "rust_gpu_delta_percent": -2.387761066646732e-06
+    },
+    {
+      "seed": 394,
+      "reference_mse": 47.872434180140495,
+      "rust_cpu_mse": 47.87243124027252,
+      "rust_gpu_mse": 47.87243007090092,
+      "rust_cpu_delta_percent": -6.141045527652267e-06,
+      "rust_gpu_delta_percent": -8.583728083877418e-06
+    },
+    {
+      "seed": 395,
+      "reference_mse": 47.87295400650501,
+      "rust_cpu_mse": 47.8729523059845,
+      "rust_gpu_mse": 47.87295245552063,
+      "rust_cpu_delta_percent": -3.5521528829463023e-06,
+      "rust_gpu_delta_percent": -3.239792512044204e-06
+    },
+    {
+      "seed": 396,
+      "reference_mse": 47.89586777529716,
+      "rust_cpu_mse": 47.89586530914307,
+      "rust_gpu_mse": 47.89586678432226,
+      "rust_cpu_delta_percent": -5.148991355508059e-06,
+      "rust_gpu_delta_percent": -2.069019622297219e-06
+    },
+    {
+      "seed": 397,
+      "reference_mse": 47.88281005795002,
+      "rust_cpu_mse": 47.8828058877945,
+      "rust_gpu_mse": 47.882805802321435,
+      "rust_cpu_delta_percent": -8.709086862790372e-06,
+      "rust_gpu_delta_percent": -8.887591551598462e-06
+    },
+    {
+      "seed": 398,
+      "reference_mse": 47.86609796252251,
+      "rust_cpu_mse": 47.86609653911591,
+      "rust_gpu_mse": 47.866096999669075,
+      "rust_cpu_delta_percent": -2.9737259987783204e-06,
+      "rust_gpu_delta_percent": -2.011556143877158e-06
+    },
+    {
+      "seed": 399,
+      "reference_mse": 47.84775024175644,
+      "rust_cpu_mse": 47.847747930908206,
+      "rust_gpu_mse": 47.847746849274635,
+      "rust_cpu_delta_percent": -4.82958596448313e-06,
+      "rust_gpu_delta_percent": -7.090159481748515e-06
+    },
+    {
+      "seed": 400,
+      "reference_mse": 47.786116228222845,
+      "rust_cpu_mse": 47.78611184654236,
+      "rust_gpu_mse": 47.7861134545207,
+      "rust_cpu_delta_percent": -9.169358861083055e-06,
+      "rust_gpu_delta_percent": -5.804410074805588e-06
+    },
+    {
+      "seed": 401,
+      "reference_mse": 47.80890937755108,
+      "rust_cpu_mse": 47.80890715332031,
+      "rust_gpu_mse": 47.80890504037142,
+      "rust_cpu_delta_percent": -4.6523353058880446e-06,
+      "rust_gpu_delta_percent": -9.07190671473046e-06
+    },
+    {
+      "seed": 402,
+      "reference_mse": 47.86255068506002,
+      "rust_cpu_mse": 47.86254982471466,
+      "rust_gpu_mse": 47.86254993697405,
+      "rust_cpu_delta_percent": -1.7975334554165556e-06,
+      "rust_gpu_delta_percent": -1.5629881056078432e-06
+    },
+    {
+      "seed": 403,
+      "reference_mse": 47.859285257673264,
+      "rust_cpu_mse": 47.859279597854616,
+      "rust_gpu_mse": 47.85928128726482,
+      "rust_cpu_delta_percent": -1.1825957313416069e-05,
+      "rust_gpu_delta_percent": -8.296004472274632e-06
+    },
+    {
+      "seed": 404,
+      "reference_mse": 47.89298974621296,
+      "rust_cpu_mse": 47.89298540802002,
+      "rust_gpu_mse": 47.892987042832374,
+      "rust_cpu_delta_percent": -9.058095906677721e-06,
+      "rust_gpu_delta_percent": -5.644626910328299e-06
+    },
+    {
+      "seed": 405,
+      "reference_mse": 47.86606980346441,
+      "rust_cpu_mse": 47.86606613769531,
+      "rust_gpu_mse": 47.86606642043591,
+      "rust_cpu_delta_percent": -7.658387490838692e-06,
+      "rust_gpu_delta_percent": -7.067696428109116e-06
+    },
+    {
+      "seed": 406,
+      "reference_mse": 47.80727219171524,
+      "rust_cpu_mse": 47.80726870994568,
+      "rust_gpu_mse": 47.80726834704876,
+      "rust_cpu_delta_percent": -7.282928726759508e-06,
+      "rust_gpu_delta_percent": -8.042011823139461e-06
+    },
+    {
+      "seed": 407,
+      "reference_mse": 47.768649448490144,
+      "rust_cpu_mse": 47.768648495864866,
+      "rust_gpu_mse": 47.76864710059166,
+      "rust_cpu_delta_percent": -1.994247877945554e-06,
+      "rust_gpu_delta_percent": -4.915145213058025e-06
+    },
+    {
+      "seed": 408,
+      "reference_mse": 47.78885503914356,
+      "rust_cpu_mse": 47.78885357112885,
+      "rust_gpu_mse": 47.78885226790905,
+      "rust_cpu_delta_percent": -3.0718767307647e-06,
+      "rust_gpu_delta_percent": -5.798913804699879e-06
+    },
+    {
+      "seed": 409,
+      "reference_mse": 47.867201145291325,
+      "rust_cpu_mse": 47.86719950675965,
+      "rust_gpu_mse": 47.86720097459555,
+      "rust_cpu_delta_percent": -3.423078098752086e-06,
+      "rust_gpu_delta_percent": -3.5660279174010157e-07
+    },
+    {
+      "seed": 410,
+      "reference_mse": 47.840768182945254,
+      "rust_cpu_mse": 47.84076571388245,
+      "rust_gpu_mse": 47.8407647359252,
+      "rust_cpu_delta_percent": -5.161001592757231e-06,
+      "rust_gpu_delta_percent": -7.205193786052888e-06
+    },
+    {
+      "seed": 411,
+      "reference_mse": 47.84017612116337,
+      "rust_cpu_mse": 47.84017501068115,
+      "rust_gpu_mse": 47.84017612731457,
+      "rust_cpu_delta_percent": -2.321233549817947e-06,
+      "rust_gpu_delta_percent": 1.2857825915091325e-08
+    },
+    {
+      "seed": 412,
+      "reference_mse": 47.85888958458901,
+      "rust_cpu_mse": 47.858887573623655,
+      "rust_gpu_mse": 47.858887906575205,
+      "rust_cpu_delta_percent": -4.20186379024301e-06,
+      "rust_gpu_delta_percent": -3.5061695324856146e-06
+    },
+    {
+      "seed": 413,
+      "reference_mse": 47.862442614078525,
+      "rust_cpu_mse": 47.86243953666687,
+      "rust_gpu_mse": 47.86244012887478,
+      "rust_cpu_delta_percent": -6.429700383225878e-06,
+      "rust_gpu_delta_percent": -5.192388041752594e-06
+    },
+    {
+      "seed": 414,
+      "reference_mse": 47.88462803809643,
+      "rust_cpu_mse": 47.884624792099,
+      "rust_gpu_mse": 47.88462330703735,
+      "rust_cpu_delta_percent": -6.778788030903371e-06,
+      "rust_gpu_delta_percent": -9.880120765970446e-06
+    },
+    {
+      "seed": 415,
+      "reference_mse": 47.809383682584766,
+      "rust_cpu_mse": 47.80937959537506,
+      "rust_gpu_mse": 47.80937838582992,
+      "rust_cpu_delta_percent": -8.548969654409433e-06,
+      "rust_gpu_delta_percent": -1.107890216234253e-05
+    },
+    {
+      "seed": 416,
+      "reference_mse": 47.84886901054382,
+      "rust_cpu_mse": 47.84886746788025,
+      "rust_gpu_mse": 47.848867807817456,
+      "rust_cpu_delta_percent": -3.2240335179345436e-06,
+      "rust_gpu_delta_percent": -2.513594132835806e-06
+    },
+    {
+      "seed": 417,
+      "reference_mse": 47.85554153342247,
+      "rust_cpu_mse": 47.85553770828247,
+      "rust_gpu_mse": 47.85553853909969,
+      "rust_cpu_delta_percent": -7.993097295155849e-06,
+      "rust_gpu_delta_percent": -6.2570032266506814e-06
+    },
+    {
+      "seed": 418,
+      "reference_mse": 47.86045093336105,
+      "rust_cpu_mse": 47.86044830055237,
+      "rust_gpu_mse": 47.86044739713669,
+      "rust_cpu_delta_percent": -5.501011024477975e-06,
+      "rust_gpu_delta_percent": -7.388614797765314e-06
+    },
+    {
+      "seed": 419,
+      "reference_mse": 47.864235311293605,
+      "rust_cpu_mse": 47.8642329580307,
+      "rust_gpu_mse": 47.86423263833523,
+      "rust_cpu_delta_percent": -4.916537144072919e-06,
+      "rust_gpu_delta_percent": -5.584458528939962e-06
+    },
+    {
+      "seed": 420,
+      "reference_mse": 47.8003659009695,
+      "rust_cpu_mse": 47.8003626285553,
+      "rust_gpu_mse": 47.80036479916573,
+      "rust_cpu_delta_percent": -6.846002420513031e-06,
+      "rust_gpu_delta_percent": -2.3050111708222687e-06
+    },
+    {
+      "seed": 421,
+      "reference_mse": 47.845186051249506,
+      "rust_cpu_mse": 47.84518213005066,
+      "rust_gpu_mse": 47.845183540916445,
+      "rust_cpu_delta_percent": -8.195597445137537e-06,
+      "rust_gpu_delta_percent": -5.2467829414482026e-06
+    },
+    {
+      "seed": 422,
+      "reference_mse": 47.786245862913134,
+      "rust_cpu_mse": 47.78624324645996,
+      "rust_gpu_mse": 47.78624394659996,
+      "rust_cpu_delta_percent": -5.475326902981692e-06,
+      "rust_gpu_delta_percent": -4.0101772791345525e-06
+    },
+    {
+      "seed": 423,
+      "reference_mse": 47.83744139430523,
+      "rust_cpu_mse": 47.83743796977997,
+      "rust_gpu_mse": 47.837436217880246,
+      "rust_cpu_delta_percent": -7.158671455620436e-06,
+      "rust_gpu_delta_percent": -1.0820865070648722e-05
+    },
+    {
+      "seed": 424,
+      "reference_mse": 47.87802338585853,
+      "rust_cpu_mse": 47.878020497131345,
+      "rust_gpu_mse": 47.87802192025185,
+      "rust_cpu_delta_percent": -6.033513888503705e-06,
+      "rust_gpu_delta_percent": -3.0611261303548076e-06
+    },
+    {
+      "seed": 425,
+      "reference_mse": 47.864201114284995,
+      "rust_cpu_mse": 47.8641995803833,
+      "rust_gpu_mse": 47.86419899557829,
+      "rust_cpu_delta_percent": -3.20469507597565e-06,
+      "rust_gpu_delta_percent": -4.426495492371174e-06
+    },
+    {
+      "seed": 426,
+      "reference_mse": 47.858603480362895,
+      "rust_cpu_mse": 47.85859767169952,
+      "rust_gpu_mse": 47.85859902880192,
+      "rust_cpu_delta_percent": -1.2137135130263488e-05,
+      "rust_gpu_delta_percent": -9.301485315305058e-06
+    },
+    {
+      "seed": 427,
+      "reference_mse": 47.84026235706806,
+      "rust_cpu_mse": 47.84025876560211,
+      "rust_gpu_mse": 47.84026150889397,
+      "rust_cpu_delta_percent": -7.50720371422986e-06,
+      "rust_gpu_delta_percent": -1.7729294365942394e-06
+    },
+    {
+      "seed": 428,
+      "reference_mse": 47.81644383103848,
+      "rust_cpu_mse": 47.816440719413755,
+      "rust_gpu_mse": 47.81643928341865,
+      "rust_cpu_delta_percent": -6.507436500768904e-06,
+      "rust_gpu_delta_percent": -9.510577236859774e-06
+    },
+    {
+      "seed": 429,
+      "reference_mse": 47.85386294028759,
+      "rust_cpu_mse": 47.85385881767273,
+      "rust_gpu_mse": 47.85386001610756,
+      "rust_cpu_delta_percent": -8.615009550183572e-06,
+      "rust_gpu_delta_percent": -6.110645722756658e-06
+    },
+    {
+      "seed": 430,
+      "reference_mse": 47.87302464394569,
+      "rust_cpu_mse": 47.873021181869504,
+      "rust_gpu_mse": 47.873020942783356,
+      "rust_cpu_delta_percent": -7.2317891230966325e-06,
+      "rust_gpu_delta_percent": -7.731206375094501e-06
+    },
+    {
+      "seed": 431,
+      "reference_mse": 47.796529949998856,
+      "rust_cpu_mse": 47.79652864303589,
+      "rust_gpu_mse": 47.79652692141533,
+      "rust_cpu_delta_percent": -2.7344306485765912e-06,
+      "rust_gpu_delta_percent": -6.336408797658066e-06
+    },
+    {
+      "seed": 432,
+      "reference_mse": 47.796027305793764,
+      "rust_cpu_mse": 47.79602581062317,
+      "rust_gpu_mse": 47.79602391066551,
+      "rust_cpu_delta_percent": -3.1282319401526593e-06,
+      "rust_gpu_delta_percent": -7.10336913734011e-06
+    },
+    {
+      "seed": 433,
+      "reference_mse": 47.84308793797493,
+      "rust_cpu_mse": 47.84308347606659,
+      "rust_gpu_mse": 47.84308400168419,
+      "rust_cpu_delta_percent": -9.326129501996405e-06,
+      "rust_gpu_delta_percent": -8.227501413493599e-06
+    },
+    {
+      "seed": 434,
+      "reference_mse": 47.806527232789996,
+      "rust_cpu_mse": 47.80652448120117,
+      "rust_gpu_mse": 47.80652326362133,
+      "rust_cpu_delta_percent": -5.755676013574629e-06,
+      "rust_gpu_delta_percent": -8.302566401052758e-06
+    },
+    {
+      "seed": 435,
+      "reference_mse": 47.85746329753399,
+      "rust_cpu_mse": 47.85745824813843,
+      "rust_gpu_mse": 47.85745868029594,
+      "rust_cpu_delta_percent": -1.0550905149564471e-05,
+      "rust_gpu_delta_percent": -9.647895504727444e-06
+    },
+    {
+      "seed": 436,
+      "reference_mse": 47.87770223503113,
+      "rust_cpu_mse": 47.87769883422852,
+      "rust_gpu_mse": 47.87770096480846,
+      "rust_cpu_delta_percent": -7.103103227823482e-06,
+      "rust_gpu_delta_percent": -2.653056874191151e-06
+    },
+    {
+      "seed": 437,
+      "reference_mse": 47.76855011646747,
+      "rust_cpu_mse": 47.76854716682434,
+      "rust_gpu_mse": 47.768547146582605,
+      "rust_cpu_delta_percent": -6.174864264352209e-06,
+      "rust_gpu_delta_percent": -6.2172388792802735e-06
+    },
+    {
+      "seed": 438,
+      "reference_mse": 47.90819676301479,
+      "rust_cpu_mse": 47.90819297599793,
+      "rust_gpu_mse": 47.908192690241336,
+      "rust_cpu_delta_percent": -7.90473680956083e-06,
+      "rust_gpu_delta_percent": -8.50120382978048e-06
+    },
+    {
+      "seed": 439,
+      "reference_mse": 47.84583656463623,
+      "rust_cpu_mse": 47.84583080558777,
+      "rust_gpu_mse": 47.84583213627339,
+      "rust_cpu_delta_percent": -1.2036676289017834e-05,
+      "rust_gpu_delta_percent": -9.25548210295446e-06
+    },
+    {
+      "seed": 440,
+      "reference_mse": 47.82654729092121,
+      "rust_cpu_mse": 47.82654470920563,
+      "rust_gpu_mse": 47.826544890880584,
+      "rust_cpu_delta_percent": -5.398080626939361e-06,
+      "rust_gpu_delta_percent": -5.018218462993218e-06
+    },
+    {
+      "seed": 441,
+      "reference_mse": 47.858989992570876,
+      "rust_cpu_mse": 47.85898847751618,
+      "rust_gpu_mse": 47.858986560916904,
+      "rust_cpu_delta_percent": -3.1656637533572507e-06,
+      "rust_gpu_delta_percent": -7.1703434856296155e-06
+    },
+    {
+      "seed": 442,
+      "reference_mse": 47.88956914148331,
+      "rust_cpu_mse": 47.88956460590362,
+      "rust_gpu_mse": 47.88956537387371,
+      "rust_cpu_delta_percent": -9.470913531206548e-06,
+      "rust_gpu_delta_percent": -7.867286477836188e-06
+    },
+    {
+      "seed": 443,
+      "reference_mse": 47.82978206501007,
+      "rust_cpu_mse": 47.829781504821774,
+      "rust_gpu_mse": 47.82977946457863,
+      "rust_cpu_delta_percent": -1.1712123160201315e-06,
+      "rust_gpu_delta_percent": -5.436845684769764e-06
+    },
+    {
+      "seed": 444,
+      "reference_mse": 47.798286347651484,
+      "rust_cpu_mse": 47.79828422393799,
+      "rust_gpu_mse": 47.79828651976585,
+      "rust_cpu_delta_percent": -4.4430745416157436e-06,
+      "rust_gpu_delta_percent": 3.6008480641669394e-07
+    },
+    {
+      "seed": 445,
+      "reference_mse": 47.77941246230602,
+      "rust_cpu_mse": 47.7794083524704,
+      "rust_gpu_mse": 47.77940802977085,
+      "rust_cpu_delta_percent": -8.601687229159438e-06,
+      "rust_gpu_delta_percent": -9.277081780556529e-06
+    },
+    {
+      "seed": 446,
+      "reference_mse": 47.80375850915909,
+      "rust_cpu_mse": 47.803754932022095,
+      "rust_gpu_mse": 47.80375492024422,
+      "rust_cpu_delta_percent": -7.4829618168514855e-06,
+      "rust_gpu_delta_percent": -7.507599786293895e-06
+    },
+    {
+      "seed": 447,
+      "reference_mse": 47.80537145063877,
+      "rust_cpu_mse": 47.80536980648041,
+      "rust_gpu_mse": 47.80536788630486,
+      "rust_cpu_delta_percent": -3.4392753756051775e-06,
+      "rust_gpu_delta_percent": -7.455927664157258e-06
+    },
+    {
+      "seed": 448,
+      "reference_mse": 47.79935305507183,
+      "rust_cpu_mse": 47.79935128250122,
+      "rust_gpu_mse": 47.79934959354401,
+      "rust_cpu_delta_percent": -3.7083569104368053e-06,
+      "rust_gpu_delta_percent": -7.241788024803242e-06
+    },
+    {
+      "seed": 449,
+      "reference_mse": 47.83536848130226,
+      "rust_cpu_mse": 47.83536479492187,
+      "rust_gpu_mse": 47.8353659938097,
+      "rust_cpu_delta_percent": -7.70639070335477e-06,
+      "rust_gpu_delta_percent": -5.200111630188076e-06
+    },
+    {
+      "seed": 450,
+      "reference_mse": 47.86209133665562,
+      "rust_cpu_mse": 47.862087624549865,
+      "rust_gpu_mse": 47.86209080328941,
+      "rust_cpu_delta_percent": -7.755836917144876e-06,
+      "rust_gpu_delta_percent": -1.114381320554969e-06
+    },
+    {
+      "seed": 451,
+      "reference_mse": 47.8051611177206,
+      "rust_cpu_mse": 47.805157858085636,
+      "rust_gpu_mse": 47.805157548666,
+      "rust_cpu_delta_percent": -6.8185837864831456e-06,
+      "rust_gpu_delta_percent": -7.465835305531243e-06
+    },
+    {
+      "seed": 452,
+      "reference_mse": 47.807356463956836,
+      "rust_cpu_mse": 47.8073521686554,
+      "rust_gpu_mse": 47.807351935744286,
+      "rust_cpu_delta_percent": -8.984603527828483e-06,
+      "rust_gpu_delta_percent": -9.471790296533555e-06
+    },
+    {
+      "seed": 453,
+      "reference_mse": 47.85761997975111,
+      "rust_cpu_mse": 47.85761754322052,
+      "rust_gpu_mse": 47.857616804790496,
+      "rust_cpu_delta_percent": -5.091207178065105e-06,
+      "rust_gpu_delta_percent": -6.63417991653148e-06
+    },
+    {
+      "seed": 454,
+      "reference_mse": 47.87366439185143,
+      "rust_cpu_mse": 47.873661295700074,
+      "rust_gpu_mse": 47.873662214779856,
+      "rust_cpu_delta_percent": -6.467337299032039e-06,
+      "rust_gpu_delta_percent": -4.547534848686752e-06
+    },
+    {
+      "seed": 455,
+      "reference_mse": 47.84467842508555,
+      "rust_cpu_mse": 47.84467688789368,
+      "rust_gpu_mse": 47.844676949179174,
+      "rust_cpu_delta_percent": -3.2128795068864235e-06,
+      "rust_gpu_delta_percent": -3.0847869036954023e-06
+    },
+    {
+      "seed": 456,
+      "reference_mse": 47.8574353644371,
+      "rust_cpu_mse": 47.85743422317505,
+      "rust_gpu_mse": 47.85743245354891,
+      "rust_cpu_delta_percent": -2.384712105563125e-06,
+      "rust_gpu_delta_percent": -6.082415759944837e-06
+    },
+    {
+      "seed": 457,
+      "reference_mse": 47.86079408800602,
+      "rust_cpu_mse": 47.86079104423523,
+      "rust_gpu_mse": 47.86079009399414,
+      "rust_cpu_delta_percent": -6.359632864771925e-06,
+      "rust_gpu_delta_percent": -8.345059776537767e-06
+    },
+    {
+      "seed": 458,
+      "reference_mse": 47.81778087869883,
+      "rust_cpu_mse": 47.81777722206116,
+      "rust_gpu_mse": 47.81777802671194,
+      "rust_cpu_delta_percent": -7.647025013213238e-06,
+      "rust_gpu_delta_percent": -5.964281135639737e-06
+    },
+    {
+      "seed": 459,
+      "reference_mse": 47.86102497179508,
+      "rust_cpu_mse": 47.86102413673401,
+      "rust_gpu_mse": 47.86102290651798,
+      "rust_cpu_delta_percent": -1.7447622013833097e-06,
+      "rust_gpu_delta_percent": -4.315154356060447e-06
+    },
+    {
+      "seed": 460,
+      "reference_mse": 47.861852434682845,
+      "rust_cpu_mse": 47.86185094432831,
+      "rust_gpu_mse": 47.86184871468544,
+      "rust_cpu_delta_percent": -3.1138672196284745e-06,
+      "rust_gpu_delta_percent": -7.772364030156353e-06
+    },
+    {
+      "seed": 461,
+      "reference_mse": 47.86387944772243,
+      "rust_cpu_mse": 47.8638755115509,
+      "rust_gpu_mse": 47.86387556096315,
+      "rust_cpu_delta_percent": -8.223678427121683e-06,
+      "rust_gpu_delta_percent": -8.120443484305184e-06
+    },
+    {
+      "seed": 462,
+      "reference_mse": 47.8187895560503,
+      "rust_cpu_mse": 47.8187867105484,
+      "rust_gpu_mse": 47.81878752868175,
+      "rust_cpu_delta_percent": -5.950593739978416e-06,
+      "rust_gpu_delta_percent": -4.239690221119474e-06
+    },
+    {
+      "seed": 463,
+      "reference_mse": 47.816482407402994,
+      "rust_cpu_mse": 47.81647926120758,
+      "rust_gpu_mse": 47.8164803732872,
+      "rust_cpu_delta_percent": -6.579729938671619e-06,
+      "rust_gpu_delta_percent": -4.2540055034123725e-06
+    },
+    {
+      "seed": 464,
+      "reference_mse": 47.80749555119276,
+      "rust_cpu_mse": 47.807491438293454,
+      "rust_gpu_mse": 47.80749348469973,
+      "rust_cpu_delta_percent": -8.603042800370275e-06,
+      "rust_gpu_delta_percent": -4.322529356670657e-06
+    },
+    {
+      "seed": 465,
+      "reference_mse": 47.825367831635475,
+      "rust_cpu_mse": 47.825365693092344,
+      "rust_gpu_mse": 47.825366913485524,
+      "rust_cpu_delta_percent": -4.471566505959146e-06,
+      "rust_gpu_delta_percent": -1.919796943639085e-06
+    },
+    {
+      "seed": 466,
+      "reference_mse": 47.79809371819496,
+      "rust_cpu_mse": 47.79809009647369,
+      "rust_gpu_mse": 47.798090974497796,
+      "rust_cpu_delta_percent": -7.577124916391398e-06,
+      "rust_gpu_delta_percent": -5.740181152624757e-06
+    },
+    {
+      "seed": 467,
+      "reference_mse": 47.85739931261539,
+      "rust_cpu_mse": 47.857396354675295,
+      "rust_gpu_mse": 47.85739631136656,
+      "rust_cpu_delta_percent": -6.1807372331301735e-06,
+      "rust_gpu_delta_percent": -6.271232622090395e-06
+    },
+    {
+      "seed": 468,
+      "reference_mse": 47.84681558098793,
+      "rust_cpu_mse": 47.84681240615845,
+      "rust_gpu_mse": 47.84681262550354,
+      "rust_cpu_delta_percent": -6.635403926313899e-06,
+      "rust_gpu_delta_percent": -6.176971978355539e-06
+    },
+    {
+      "seed": 469,
+      "reference_mse": 47.85385924501419,
+      "rust_cpu_mse": 47.85385721797943,
+      "rust_gpu_mse": 47.853857848978045,
+      "rust_cpu_delta_percent": -4.2358856533475375e-06,
+      "rust_gpu_delta_percent": -2.917290620185753e-06
+    },
+    {
+      "seed": 470,
+      "reference_mse": 47.87644643931389,
+      "rust_cpu_mse": 47.876444594955444,
+      "rust_gpu_mse": 47.876444173812864,
+      "rust_cpu_delta_percent": -3.852329444331559e-06,
+      "rust_gpu_delta_percent": -4.7319740570372915e-06
+    },
+    {
+      "seed": 471,
+      "reference_mse": 47.792738157200816,
+      "rust_cpu_mse": 47.79273536338806,
+      "rust_gpu_mse": 47.79273513588905,
+      "rust_cpu_delta_percent": -5.8456846474541635e-06,
+      "rust_gpu_delta_percent": -6.321696310873648e-06
+    },
+    {
+      "seed": 472,
+      "reference_mse": 47.81814123718738,
+      "rust_cpu_mse": 47.81813799171448,
+      "rust_gpu_mse": 47.81813699250221,
+      "rust_cpu_delta_percent": -6.787116391127057e-06,
+      "rust_gpu_delta_percent": -8.87672557681185e-06
+    },
+    {
+      "seed": 473,
+      "reference_mse": 47.856293792176245,
+      "rust_cpu_mse": 47.85628944759369,
+      "rust_gpu_mse": 47.85628989531994,
+      "rust_cpu_delta_percent": -9.078393270467444e-06,
+      "rust_gpu_delta_percent": -8.14282928862653e-06
+    },
+    {
+      "seed": 474,
+      "reference_mse": 47.84399275612831,
+      "rust_cpu_mse": 47.84398978614807,
+      "rust_gpu_mse": 47.843990012574196,
+      "rust_cpu_delta_percent": -6.2076345730410765e-06,
+      "rust_gpu_delta_percent": -5.7343753190330915e-06
+    },
+    {
+      "seed": 475,
+      "reference_mse": 47.85091682070494,
+      "rust_cpu_mse": 47.85091273651123,
+      "rust_gpu_mse": 47.850912882936,
+      "rust_cpu_delta_percent": -8.535246498464488e-06,
+      "rust_gpu_delta_percent": -8.229244496948951e-06
+    },
+    {
+      "seed": 476,
+      "reference_mse": 47.81066084110737,
+      "rust_cpu_mse": 47.81065864067077,
+      "rust_gpu_mse": 47.810656863689424,
+      "rust_cpu_delta_percent": -4.602397374320333e-06,
+      "rust_gpu_delta_percent": -8.319102640097498e-06
+    },
+    {
+      "seed": 477,
+      "reference_mse": 47.85323944936991,
+      "rust_cpu_mse": 47.85323547859192,
+      "rust_gpu_mse": 47.85323698966503,
+      "rust_cpu_delta_percent": -8.297824838354728e-06,
+      "rust_gpu_delta_percent": -5.14010108920715e-06
+    },
+    {
+      "seed": 478,
+      "reference_mse": 47.80614010756016,
+      "rust_cpu_mse": 47.806137687301636,
+      "rust_gpu_mse": 47.80613654153347,
+      "rust_cpu_delta_percent": -5.062652030929371e-06,
+      "rust_gpu_delta_percent": -7.459348705385338e-06
+    },
+    {
+      "seed": 479,
+      "reference_mse": 47.89193837600946,
+      "rust_cpu_mse": 47.891934521102904,
+      "rust_gpu_mse": 47.89193485605717,
+      "rust_cpu_delta_percent": -8.049176314361972e-06,
+      "rust_gpu_delta_percent": -7.349780384302562e-06
+    },
+    {
+      "seed": 480,
+      "reference_mse": 47.80365843975544,
+      "rust_cpu_mse": 47.80365786628723,
+      "rust_gpu_mse": 47.80365819518566,
+      "rust_cpu_delta_percent": -1.1996324600360708e-06,
+      "rust_gpu_delta_percent": -5.116130963322973e-07
+    },
+    {
+      "seed": 481,
+      "reference_mse": 47.90606604788304,
+      "rust_cpu_mse": 47.90606351222992,
+      "rust_gpu_mse": 47.906063481640814,
+      "rust_cpu_delta_percent": -5.292968774384121e-06,
+      "rust_gpu_delta_percent": -5.356821031199388e-06
+    },
+    {
+      "seed": 482,
+      "reference_mse": 47.860589169216155,
+      "rust_cpu_mse": 47.860585194396975,
+      "rust_gpu_mse": 47.86058554911614,
+      "rust_cpu_delta_percent": -8.304994247865238e-06,
+      "rust_gpu_delta_percent": -7.563843407165649e-06
+    },
+    {
+      "seed": 483,
+      "reference_mse": 47.869663276779654,
+      "rust_cpu_mse": 47.86966032600403,
+      "rust_gpu_mse": 47.86966109403372,
+      "rust_cpu_delta_percent": -6.164187127399856e-06,
+      "rust_gpu_delta_percent": -4.559768729262004e-06
+    },
+    {
+      "seed": 484,
+      "reference_mse": 47.803701491713525,
+      "rust_cpu_mse": 47.80369839363098,
+      "rust_gpu_mse": 47.803700041472915,
+      "rust_cpu_delta_percent": -6.480842373868256e-06,
+      "rust_gpu_delta_percent": -3.033741247104871e-06
+    },
+    {
+      "seed": 485,
+      "reference_mse": 47.874196248674394,
+      "rust_cpu_mse": 47.874193212127686,
+      "rust_gpu_mse": 47.87419295823574,
+      "rust_cpu_delta_percent": -6.34276279276591e-06,
+      "rust_gpu_delta_percent": -6.873094304804539e-06
+    },
+    {
+      "seed": 486,
+      "reference_mse": 47.86138429629803,
+      "rust_cpu_mse": 47.86138114356994,
+      "rust_gpu_mse": 47.86138107099533,
+      "rust_cpu_delta_percent": -6.587206224928366e-06,
+      "rust_gpu_delta_percent": -6.738841229481096e-06
+    },
+    {
+      "seed": 487,
+      "reference_mse": 47.86938324801922,
+      "rust_cpu_mse": 47.869381095314026,
+      "rust_gpu_mse": 47.86938024938107,
+      "rust_cpu_delta_percent": -4.497039751694132e-06,
+      "rust_gpu_delta_percent": -6.264208873840715e-06
+    },
+    {
+      "seed": 488,
+      "reference_mse": 47.89524933257103,
+      "rust_cpu_mse": 47.8952434879303,
+      "rust_gpu_mse": 47.89524530744553,
+      "rust_cpu_delta_percent": -1.2202965438135038e-05,
+      "rust_gpu_delta_percent": -8.404018259078327e-06
+    },
+    {
+      "seed": 489,
+      "reference_mse": 47.82841373137236,
+      "rust_cpu_mse": 47.82841147975922,
+      "rust_gpu_mse": 47.828409020113945,
+      "rust_cpu_delta_percent": -4.707689349459088e-06,
+      "rust_gpu_delta_percent": -9.85033381528666e-06
+    },
+    {
+      "seed": 490,
+      "reference_mse": 47.876858202552796,
+      "rust_cpu_mse": 47.87685575656891,
+      "rust_gpu_mse": 47.87685609562397,
+      "rust_cpu_delta_percent": -5.108906431239291e-06,
+      "rust_gpu_delta_percent": -4.400724906705733e-06
+    },
+    {
+      "seed": 491,
+      "reference_mse": 47.86206069846153,
+      "rust_cpu_mse": 47.862055277252196,
+      "rust_gpu_mse": 47.862057610929014,
+      "rust_cpu_delta_percent": -1.132673616011104e-05,
+      "rust_gpu_delta_percent": -6.45089759387929e-06
+    },
+    {
+      "seed": 492,
+      "reference_mse": 47.86808349871635,
+      "rust_cpu_mse": 47.868081243515014,
+      "rust_gpu_mse": 47.86808211874962,
+      "rust_cpu_delta_percent": -4.711283951852607e-06,
+      "rust_gpu_delta_percent": -2.8828535225677854e-06
+    },
+    {
+      "seed": 493,
+      "reference_mse": 47.835400463628766,
+      "rust_cpu_mse": 47.83539868087769,
+      "rust_gpu_mse": 47.83539753296375,
+      "rust_cpu_delta_percent": -3.7268446773097708e-06,
+      "rust_gpu_delta_percent": -6.126561047370416e-06
+    },
+    {
+      "seed": 494,
+      "reference_mse": 47.86499739120006,
+      "rust_cpu_mse": 47.86499535446167,
+      "rust_gpu_mse": 47.86499531037808,
+      "rust_cpu_delta_percent": -4.255172891820536e-06,
+      "rust_gpu_delta_percent": -4.347272741789254e-06
+    },
+    {
+      "seed": 495,
+      "reference_mse": 47.8263915892005,
+      "rust_cpu_mse": 47.8263888671875,
+      "rust_gpu_mse": 47.82638980355263,
+      "rust_cpu_delta_percent": -5.691445481570412e-06,
+      "rust_gpu_delta_percent": -3.7336035818569258e-06
+    },
+    {
+      "seed": 496,
+      "reference_mse": 47.81776217813492,
+      "rust_cpu_mse": 47.81775871276855,
+      "rust_gpu_mse": 47.81775934164524,
+      "rust_cpu_delta_percent": -7.247027489221125e-06,
+      "rust_gpu_delta_percent": -5.931874580422658e-06
+    },
+    {
+      "seed": 497,
+      "reference_mse": 47.85645281443596,
+      "rust_cpu_mse": 47.85645164680481,
+      "rust_gpu_mse": 47.85645139567852,
+      "rust_cpu_delta_percent": -2.439861468417348e-06,
+      "rust_gpu_delta_percent": -2.964610534839096e-06
+    },
+    {
+      "seed": 498,
+      "reference_mse": 47.835217591643335,
+      "rust_cpu_mse": 47.83521386699677,
+      "rust_gpu_mse": 47.83521641004086,
+      "rust_cpu_delta_percent": -7.786410838317437e-06,
+      "rust_gpu_delta_percent": -2.4701517831182684e-06
+    },
+    {
+      "seed": 499,
+      "reference_mse": 47.87042825007439,
+      "rust_cpu_mse": 47.870426435470584,
+      "rust_gpu_mse": 47.87042462235689,
+      "rust_cpu_delta_percent": -3.790657143731835e-06,
+      "rust_gpu_delta_percent": -7.578201466351686e-06
+    },
+    {
+      "seed": 500,
+      "reference_mse": 47.780462567186355,
+      "rust_cpu_mse": 47.78045953025818,
+      "rust_gpu_mse": 47.780460388064384,
+      "rust_cpu_delta_percent": -6.356004134122628e-06,
+      "rust_gpu_delta_percent": -4.560696686972676e-06
+    }
+  ],
+  "summary": {
+    "rust_cpu": {
+      "median_delta_percent": -6.4048271908312415e-06,
+      "p95_absolute_delta_percent": 1.083149884784084e-05,
+      "better_than_reference_count": 497,
+      "equal_count": 0,
+      "worse_than_reference_count": 3
+    },
+    "rust_gpu": {
+      "median_delta_percent": -6.267720747965555e-06,
+      "p95_absolute_delta_percent": 1.0015473007052298e-05,
+      "better_than_reference_count": 495,
+      "equal_count": 0,
+      "worse_than_reference_count": 5
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "timestamp": "2026-12-01T01:26:07+0800",
+  "dataset": {
+    "generator": "isotropic Gaussian mixture from a seeded NumPy RandomState",
+    "seed": 2026,
+    "n": 300000,
+    "d": 128,
+    "k": 1024,
+    "epochs": 3.0
+  },
+  "platform": {
+    "python": "3.11.5 (tags/v3.11.5:cce6ba9, Aug 24 2023, 14:38:34) [MSC v.1936 64 bit (AMD64)]",
+    "torch": "2.10.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "cpu": "Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",
+    "logical_threads": 12
+  },
+  "reference_note": "closing_handover is disabled because the installed FAISS wheel does not contain the new private C++ helpers required by Triton/CuTe closing; the CPU and GPU comparison use the same no-handover recipe.",
+  "methods": {
+    "reference-cpu": {
+      "timing": {
+        "cold_seconds": 1.7215899000002537,
+        "median_seconds": 1.7203491000000213,
+        "min_seconds": 1.7079658999991807,
+        "runs": [
+          1.7215899000002537,
+          1.7079658999991807,
+          1.7203491000000213
+        ]
+      },
+      "mse": 127.58196147583008,
+      "splits": 321
+    },
+    "rust-cpu": {
+      "timing": {
+        "cold_seconds": 1.2014370000015333,
+        "median_seconds": 1.180233600000065,
+        "min_seconds": 1.122640900000988,
+        "runs": [
+          1.2014370000015333,
+          1.122640900000988,
+          1.180233600000065
+        ]
+      },
+      "mse": 127.58205564534505,
+      "splits": 317
+    },
+    "reference-gpu": {
+      "timing": {
+        "cold_seconds": 0.3741465999992215,
+        "median_seconds": 0.20695400000113295,
+        "min_seconds": 0.20387549999941257,
+        "runs": [
+          0.3741465999992215,
+          0.20387549999941257,
+          0.20695400000113295
+        ]
+      },
+      "mse": 127.58196928464254,
+      "splits": 304
+    },
+    "rust-gpu-torch": {
+      "timing": {
+        "cold_seconds": 0.21265440000024682,
+        "median_seconds": 0.13440759999866714,
+        "min_seconds": 0.1320266000002448,
+        "runs": [
+          0.21265440000024682,
+          0.1320266000002448,
+          0.13440759999866714
+        ]
+      },
+      "mse": 127.58196019900004,
+      "splits": 308
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Rust e-means
+Copyright 2026 tzy
+
+This product contains an independent Rust/CUDA reproduction of the e-means
+algorithm and semantics documented by Meta FAIR / FAISS.
+
+Reference implementation path:
+faiss/contrib/e_means
+
+Reference project:
+https://github.com/facebookresearch/faiss/tree/main/contrib/e_means
+
+Reference paper:
+https://arxiv.org/abs/2611.09501
+
+The upstream reference implementation is distributed under the MIT License.
+This project is distributed under the MIT License.

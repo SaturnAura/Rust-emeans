@@ -1,0 +1,27 @@
+[build-system]
+requires = ["maturin>=1.16,<2"]
+build-backend = "maturin"
+
+[project]
+name = "rust-emeans"
+version = "0.1.0"
+description = "Fast CPU e-means with a PyO3 Python API"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+dependencies = ["numpy>=1.23"]
+classifiers = [
+  "Programming Language :: Rust",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "License :: OSI Approved :: MIT License",
+]
+
+[project.optional-dependencies]
+gpu = ["torch>=2.0"]
+
+[tool.maturin]
+python-source = "python"
+module-name = "rust_emeans._rust_emeans"
+features = ["python"]
+strip = true
